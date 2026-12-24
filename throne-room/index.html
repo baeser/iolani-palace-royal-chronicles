@@ -68,7 +68,7 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
 .stmt{counter-reset:l;display:grid;margin:0;padding:0;list-style:none;border-top:1.5px solid var(--line)}.stmt button{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:6px 24px;align-items:center;width:100%;text-align:left;border:0;border-bottom:1.5px solid var(--line);border-radius:0;padding:16px 8px;font:400 clamp(19px,2.2vw,23px)/1.42 OS,Georgia,serif}.stmt button:hover{background:var(--soft)}.stmt small{font:600 15px/1.3 SS,sans-serif}.stmt .s span{text-decoration:line-through 2px var(--pop)}.stmt .k span{text-decoration:line-through 2px var(--pop)}.stmt .k small{color:var(--pop)}.stmt .k{background:light-dark(#fde4df,#4a1213)}.stmt button:disabled{cursor:default}
 @media(max-width:860px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.time{grid-template-columns:minmax(0,1fr);gap:20px}.time li{border-top:0;border-left:8px solid var(--sun);padding:0 0 0 16px}}
 @media(max-width:720px){.sides,.look #say{grid-template-columns:minmax(0,1fr)}.stmt button{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:400px){.tiles{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:330px){.tiles{grid-template-columns:minmax(0,1fr)}}
 
 </style>
 </head>
@@ -131,7 +131,7 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
 <section class="band dark" id="trial"><div class="in">
  <h2>The Republic against the Queen</h2>
  <p>At first she was charged with treason. Then the charge was changed to <b>misprision of treason</b>. That means knowing about a plot against the government and not reporting it. Here is some of what each side said.</p>
- <div class="sides"><div class="lab" style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px"><h3>The government's case</h3><ul id="gov"></ul></div><div class="lab" style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px"><h3>The Queen's answer</h3><ul id="qn"></ul></div></div>
+ <div class="sides"><div class="lab" style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-content:start"><h3>The government's case</h3><ul id="gov"></ul></div><div class="lab" style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-content:start"><h3>The Queen's answer</h3><ul id="qn"></ul></div></div>
  <div class="ask" id="ask"></div><p id="ruling" aria-live="polite" style="font-size:20px"></p>
 </div></section>
 
