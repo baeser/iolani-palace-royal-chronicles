@@ -70,15 +70,16 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
 @media(max-width:720px){.sides,.look #say{grid-template-columns:minmax(0,1fr)}.stmt button{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:330px){.tiles{grid-template-columns:minmax(0,1fr)}}
 
-nav.rooms{position:static;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:0;background:#1b070d;color:#fff;overflow:visible}
+nav.rooms{position:static;display:grid;grid-template-columns:minmax(0,.62fr) repeat(4,minmax(0,1fr));gap:0;padding:0;background:#1b070d;color:#fff;overflow:visible}
 nav.rooms a{padding:0 8px;min-height:46px;display:flex;align-items:center;justify-content:center;gap:10px;color:#fff;font-size:16px;line-height:1.2;text-align:center}nav.rooms a span{font-weight:400;font-size:15px}
 nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);text-decoration:none}nav.rooms a:focus-visible{outline:3px solid #fff;outline-offset:-5px}nav.rooms a[aria-current]:focus-visible{outline-color:var(--t)}
-@media(max-width:1159px){nav.rooms a span{display:none}}@media(max-width:560px){nav.rooms a{font-size:15px;min-height:54px;word-spacing:100vw}}
+@media(max-width:1159px){nav.rooms a span{display:none}}@media(max-width:560px){nav.rooms{grid-template-columns:repeat(5,minmax(0,1fr))}nav.rooms a{padding:0 3px;font-size:15px;min-height:54px;word-spacing:100vw}}
+@media(max-width:350px){nav.rooms a{font-size:14px}}
 @media(min-width:721px) and (min-height:560px){nav.rooms{position:sticky;top:0;z-index:6}nav:not(.rooms){top:46px}html{scroll-padding-top:110px}}
 </style>
 </head>
 <body>
-<nav class="rooms" aria-label="Rooms of the Palace"><a href="https://baeser.github.io/the-queens-riddle/grand-hall/" style="--c:#0f5a4c;--t:#fff">Grand Hall<span>Ahead of its time?</span></a><a href="https://baeser.github.io/the-queens-riddle/gold-room/" style="--c:#f4bd2b;--t:#2c0a1e">Gold Room<span>The song list on trial</span></a><a href="https://baeser.github.io/the-queens-riddle/throne-room/" style="--c:#a81522;--t:#fff" aria-current="page">Throne Room<span>Struck from the record</span></a><a href="https://baeser.github.io/the-queens-riddle/" style="--c:#4b1232;--t:#fff">Upstairs Room<span>The Queen’s riddle</span></a></nav>
+<nav class="rooms" aria-label="Rooms of the Palace"><a href="https://baeser.github.io/the-queens-riddle/" style="--c:#0b2146;--t:#fff">Front Door</a><a href="https://baeser.github.io/the-queens-riddle/grand-hall/" style="--c:#0f5a4c;--t:#fff">Grand Hall<span>Ahead of its time?</span></a><a href="https://baeser.github.io/the-queens-riddle/gold-room/" style="--c:#f4bd2b;--t:#2c0a1e">Gold Room<span>The song list on trial</span></a><a href="https://baeser.github.io/the-queens-riddle/throne-room/" style="--c:#a81522;--t:#fff" aria-current="page">Throne Room<span>Struck from the record</span></a><a href="https://baeser.github.io/the-queens-riddle/upstairs-room/" style="--c:#4b1232;--t:#fff">Upstairs Room<span>The Queen’s riddle</span></a></nav>
 <header class="red">
  <div class="top">
   <h1>Struck from the record</h1>
@@ -153,7 +154,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <h2>So how can you still read them?</h2>
  <p>The Queen published her life story in 1898, three years after the trial. She printed her statement in it, and then she printed the list of lines the court had erased.</p>
  <div class="note"><h3>On paper</h3><p style="font:400 clamp(22px,3vw,30px)/1.4 OS,Georgia,serif">What was the court trying to protect by striking those lines? Did it work?</p><p>Use one struck line and one Hawaiian word from this room.</p></div>
- <p><a class="go btn" href="https://baeser.github.io/the-queens-riddle/">Next room, upstairs: The Queen's riddle</a></p>
+ <p><a class="go btn" href="https://baeser.github.io/the-queens-riddle/upstairs-room/">Next room, upstairs: The Queen's riddle</a></p>
 </div></section>
 
 <section class="band"><div class="in">
