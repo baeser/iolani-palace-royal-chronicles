@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ahead of its time?</title>
+<meta name="claude:search" content="An interactive history lesson set in the Grand Hall of ʻIolani Palace. Students meet nine rulers from Kamehameha I to Liliʻuokalani, sound out Hawaiian syllables, weigh conflicting literacy numbers, decode three famous sentences, find the women named in the 1840 constitution, and judge whether the kingdom was ahead of its time. Green and koa wood, period lettering. Working draft.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:OS;src:url(fonts/old-standard-tt-latin-400-normal.woff2);unicode-range:U+0-FF,U+2BB-2DC,U+2000-206F}
+@font-face{font-family:OS;src:url(fonts/old-standard-tt-latin-ext-400-normal.woff2);unicode-range:U+100-2BA}
+@font-face{font-family:OS;font-weight:700;src:url(fonts/old-standard-tt-latin-700-normal.woff2);unicode-range:U+0-FF,U+2BB-2DC,U+2000-206F}
+@font-face{font-family:OS;font-weight:700;src:url(fonts/old-standard-tt-latin-ext-700-normal.woff2);unicode-range:U+100-2BA}
+@font-face{font-family:SS;font-weight:200 900;src:url(fonts/source-sans-3-latin-wght-normal.woff2);unicode-range:U+0-FF,U+2BB-2DC,U+2000-206F}
+@font-face{font-family:SS;font-weight:200 900;src:url(fonts/source-sans-3-latin-ext-wght-normal.woff2);unicode-range:U+100-2BA}
+:root{color-scheme:light dark;--green:#0f5a4c;--deep:#062a24;--sun:#ffcf4d;--koa:#8c3f16;--bg:light-dark(#fff,#071f1b);--ink:light-dark(#062a24,#eef7f2);--soft:light-dark(#e2f1ea,#0e352e);--line:light-dark(#8dbcab,#3f7668);--good:light-dark(#0f5a4c,#8fe0c6);--bad:light-dark(#a3182f,#ffb0b8);--pop:light-dark(#9a4314,#ffb887)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 SS,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.haw{font-family:OS,Georgia,serif;font-weight:700;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.6vw,46px)}h3{font-size:24px}p{margin:0;max-width:66ch}a{color:inherit}
+.band{padding:clamp(36px,6vw,76px) max(5vw,16px)}.in{max-width:1120px;margin:auto;display:grid;gap:26px}
+.green{background:var(--green);color:#fff}.koa{background:var(--koa);color:#fff}.sun{background:var(--sun);color:var(--deep)}.soft{background:var(--soft)}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border-radius:6px;border:1.5px solid currentColor;background:none;padding:8px 16px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:6px;text-decoration:none}
+.go{background:var(--sun);color:var(--deep);border-color:var(--sun);font-weight:700}
+:focus-visible{outline:3px solid #2f8fff;outline-offset:3px}
+cite{font-style:normal;font-size:15px;opacity:.88;font-family:SS,sans-serif}
+blockquote{margin:0;font:400 clamp(20px,2.6vw,26px)/1.4 OS,Georgia,serif;max-width:50ch}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.top{max-width:1120px;margin:auto;padding:clamp(26px,4vw,48px) max(5vw,16px) 24px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px 48px;align-items:end}
+h1{font-size:clamp(42px,7.4vw,80px)}.top p{font-size:20px;line-height:1.45}.top .draft{grid-column:1/-1;font-size:15px}
+.stage{background:#5d2a10}#room{display:block;width:100%;max-width:1360px;margin:auto;height:auto}
+.fr{cursor:pointer}.fr .ed{fill:#d9a02a}.fr:hover .ed{fill:#ffcf4d}.fr.on .ed{fill:#fff}
+.look{background:var(--deep);color:#fff}.look .in{gap:18px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px}.tabs [aria-pressed=true]{background:var(--sun);color:var(--deep);border-color:var(--sun);font-weight:700}
+#say{margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:10px 40px;min-height:200px;align-content:start}#say h3{font-size:34px}#say>div{display:grid;gap:10px;align-content:start}#say b{color:var(--sun)}
+nav{position:sticky;top:0;z-index:5;background:var(--koa);color:#fff;display:flex;gap:4px;overflow-x:auto;padding:0 max(3vw,8px)}
+nav a{flex:none;padding:12px;text-decoration:none;font-weight:600;font-size:16px}nav a:hover{text-decoration:underline}
+.lab{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 48px;align-items:start}.lab>div{display:grid;gap:16px}
+.syl{border-collapse:separate;border-spacing:5px;width:100%;table-layout:fixed;margin:-5px}.syl button{width:100%;padding:0;font:400 clamp(20px,2.6vw,26px)/1 OS,Georgia,serif;background:var(--bg);border-color:var(--line);min-height:44px}.syl button:hover{border-color:var(--pop)}.syl .hit{background:var(--sun);color:var(--deep)}.syl td{padding:0}
+.spell{background:var(--deep);color:#fff;border-radius:10px;padding:24px}.slots{display:flex;flex-wrap:wrap;gap:8px;min-height:58px}.slots span{min-width:54px;padding:8px 10px;border-bottom:4px solid var(--sun);font:700 30px/1.1 OS,Georgia,serif;text-align:center}
+.count{display:grid;gap:18px;list-style:none;margin:0;padding:0}.count li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 20px;align-items:center}.count b{font:700 24px/1.1 OS,Georgia,serif}.count div{height:42px;background:#ffffff26;border-radius:4px;position:relative}.count i{display:block;height:100%;background:var(--sun);border-radius:4px}.count strong{position:absolute;left:12px;top:0;line-height:42px;color:var(--deep);font-size:20px}.count .z{color:#fff}.count span{grid-column:2;font-size:17px;line-height:1.4}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.cards button{display:grid;gap:4px;text-align:left;background:var(--bg);border-color:var(--line);padding:14px;align-content:start}.cards .haw{font-size:26px}.cards span{font-size:16px;line-height:1.3}.cards button:hover{border-color:var(--pop)}
+.quiz{background:var(--deep);color:#fff;border-radius:10px;padding:clamp(18px,3vw,34px);display:grid;gap:18px}.bar{height:12px;background:#ffffff33;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--sun);width:0;transition:width .3s}
+.q{font-size:22px;font-weight:600}.q .haw{font-size:40px;display:block;margin-top:6px}.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.opts button{background:#fff;color:var(--deep);border-color:#fff;font-size:19px;text-align:left;min-height:56px}.opts button.y{background:#bff0df;border-color:#0f5a4c}.opts button.n{background:#ffd3d8;border-color:#a3182f}.opts button:disabled{cursor:default}
+#fb{min-height:52px}.row label{display:flex;gap:8px;align-items:center;min-height:44px;font-size:16px}input[type=checkbox]{width:22px;height:22px;accent-color:#8c3f16}
+.ln{display:grid;gap:16px;padding:30px 0;border-top:1.5px solid var(--line)}.ln .haw{font-size:clamp(28px,4.6vw,44px);display:flex;flex-wrap:wrap;gap:4px 6px;align-items:start}
+.w{border:0;border-bottom:3px dotted var(--pop);border-radius:0;padding:2px 4px;font:inherit;display:grid;justify-items:start;gap:4px}.w small{font:600 16px/1.2 SS,sans-serif;color:var(--good);max-width:9em;text-align:left}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.pick button{text-align:left;border-color:var(--line);font-size:17px;line-height:1.35}.pick .y{border-color:var(--good);background:light-dark(#dff5ed,#12483c);font-weight:700}.pick .n{border-color:var(--bad);opacity:.7}
+.note{background:var(--sun);color:var(--deep);padding:22px 26px;border-radius:8px;display:grid;gap:10px}.note p{max-width:76ch}
+.names{display:flex;flex-wrap:wrap;gap:10px}.names button{font:400 22px/1.1 OS,Georgia,serif;border-color:#ffffff88}.names .f{background:var(--sun);color:var(--deep);border-color:var(--sun);font-weight:700}.names .m{border-style:dashed;opacity:.85}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px}
+.first{display:grid}.first>div{display:grid;grid-template-columns:minmax(0,1.3fr) auto minmax(0,1.5fr);gap:12px 28px;align-items:center;padding:20px 0;border-top:1.5px solid var(--line)}.first p{font-size:21px;line-height:1.35;font-weight:600}.first span{font-size:17px;line-height:1.45}.first .y{background:var(--good);color:var(--bg);border-color:var(--good);font-weight:700}.first .n{opacity:.6}
+.weigh{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.weigh div{background:#fff;color:var(--deep);border-radius:8px;padding:18px;display:grid;gap:12px;grid-template-rows:auto 1fr auto}.weigh b{font:700 26px/1 OS,Georgia,serif}.weigh p{font-size:17px;line-height:1.4}.weigh select{font:600 17px SS,sans-serif;min-height:46px;width:100%;border-radius:6px;border:1.5px solid var(--deep);background:#fff;color:var(--deep);padding:0 8px}.weigh .a{background:#d4f1e4}.weigh .b{background:#ffe0cd}
+.claim{font:400 clamp(20px,2.4vw,26px)/1.5 OS,Georgia,serif;max-width:none}
+details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:pointer;font-weight:700;min-height:44px;font-size:19px}details ul{margin:8px 0 0;padding-left:20px;display:grid;gap:8px;font-size:17px;max-width:80ch}
+@media(max-width:860px){.cards,.weigh{grid-template-columns:repeat(2,minmax(0,1fr))}.lab,.first>div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.pick,.duo,.top,#say{grid-template-columns:minmax(0,1fr)}.count li{grid-template-columns:minmax(0,1fr)}.count span{grid-column:1}}
+@media(max-width:460px){.weigh{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="green">
+ <div class="top">
+  <h1>Ahead of its time?</h1>
+  <p>In October 1840, a Pacific island kingdom adopted a constitution and a school law. They promised commoners and chiefs the same rights, gave women seats in the government, and required children to go to school. How far did those promises reach?</p>
+  <p class="draft">Working draft for review. The spoken Hawaiian is a computer voice, standing in until a fluent speaker can record it.</p>
+ </div>
+ <div class="stage"><svg id="room" viewBox="0 0 1200 600" role="group" aria-label="Drawing of the Grand Hall: a koa staircase with nine framed pictures, one for each leader">
+  <defs>
+   <linearGradient id="wl" y2="1" x2="0"><stop stop-color="#cfe8dc"/><stop offset="1" stop-color="#a5cfbd"/></linearGradient>
+   <linearGradient id="fl" y2="1" x2="0"><stop stop-color="#a9602c"/><stop offset="1" stop-color="#5d2a10"/></linearGradient>
+   <linearGradient id="kw" x1="0" x2="1"><stop stop-color="#7a3312"/><stop offset=".5" stop-color="#b9632a"/><stop offset="1" stop-color="#7a3312"/></linearGradient>
+  </defs>
+  <rect width="1200" height="450" fill="url(#wl)"/><rect width="1200" height="26" fill="#f6fbf8"/><rect y="26" width="1200" height="9" fill="#8c3f16"/>
+  <rect y="404" width="1200" height="46" fill="#8c3f16"/><rect y="398" width="1200" height="8" fill="#c9742b"/><path d="M0 418H1200M0 438H1200" stroke="#5d2a10" stroke-width="2"/>
+  <rect y="450" width="1200" height="150" fill="url(#fl)"/><path d="M0 484H1200M0 528H1200M0 574H1200M160 450L70 600M330 450L280 600M870 450L920 600M1040 450L1130 600" stroke="#4a200b" stroke-width="3" opacity=".45"/>
+  <g id="niches"></g>
+  <!-- staircase -->
+  <path d="M500 214H700V450H500Z" fill="#5d2a10"/><path d="M516 226H684V300H516Z" fill="#0f5a4c"/>
+  <g id="steps"></g>
+  <path d="M500 214l-62 330h26l58-318ZM700 214l62 330h-26l-58-318Z" fill="url(#kw)"/>
+  <path d="M424 462h50v116h-50ZM726 462h50v116h-50Z" fill="url(#kw)"/><path d="M418 452h62v14h-62ZM720 452h62v14h-62ZM418 572h62v12h-62ZM720 572h62v12h-62Z" fill="#5d2a10"/><circle cx="449" cy="438" r="17" fill="#c9742b"/><circle cx="751" cy="438" r="17" fill="#c9742b"/>
+  <!-- chandelier -->
+  <path d="M600 35V60" stroke="#8a6110" stroke-width="5"/>
+  <g id="frames"></g>
+ </svg></div>
+ <div class="band look"><div class="in"><div class="tabs" id="tabs"></div><div id="say" aria-live="polite"></div><p style="font-size:16px">The real Grand Hall holds ten royal portraits. This drawing uses an object for each leader instead of a face.</p></div></div>
+</header>
+<nav aria-label="Parts of this lesson"><a href="#read">Learn to read</a><a href="#count">The numbers</a><a href="#words">The words</a><a href="#three">Three sentences</a><a href="#names">Fifteen names</a><a href="#first">Which came first?</a><a href="#weigh">Your verdict</a></nav>
+
+<section class="band soft" id="read"><div class="in">
+ <h2>Learn to read in five minutes</h2>
+ <p>In the 1820s, Hawaiians of every age crowded into new schools to learn this chart. Every syllable ends in a vowel, and each vowel keeps one basic sound. Learn the pieces and you can sound out almost any Hawaiian word.</p>
+ <div class="lab">
+  <div><table class="syl" aria-label="Hawaiian syllables. Choose one to hear it."><tbody id="syl"></tbody></table>
+  <p style="font-size:16px"><span lang="haw">a</span> as in f<b>a</b>ther, <span lang="haw">e</span> as in b<b>e</b>t, <span lang="haw">i</span> as in mach<b>i</b>ne, <span lang="haw">o</span> as in b<b>o</b>ne, <span lang="haw">u</span> as in r<b>u</b>le</p></div>
+  <div class="spell"><h3 id="sph">Spell what you hear</h3><p id="spq"></p><div class="slots" id="slots" lang="haw"></div><p id="spf" aria-live="polite" style="min-height:3em"></p><div class="row" id="spb"></div></div>
+ </div>
+</div></section>
+
+<section class="band green" id="count"><div class="in">
+ <h2>How fast did a nation learn to read?</h2>
+ <p>American missionaries arrived in 1820. They worked with Hawaiians to set the language in type, and the first spelling book came off the press in 1822. Then the chiefs took over. They ordered schools built and sent their best students out to teach. By 1831 there were about 1,100 schools, and most of the pupils were adults.</p>
+ <ol class="count">
+  <li><b>1820</b><div><strong class="z">Almost no one</strong></div><span>Hawaiian had no standard written form yet. History, law and family lines were kept in memory and chant.</span></li>
+  <li><b>1831</b><div><i style="width:40%"></i><strong>About 40%</strong></div><span>Share of the whole population enrolled in a school.</span></li>
+  <li><b>Early 1830s</b><div><i style="width:91%"></i><strong>91%</strong></div><span>Share who could read, according to historian John Laimana.</span></li>
+  <li><b>1853</b><div><i style="width:75%"></i><strong>Nearly 75%</strong></div><span>Share of people over 16 who could read, in the figure many books repeat.</span></li>
+ </ol>
+ <div class="note"><h3>Two numbers, one kingdom</h3><p>Reading probably did not collapse in 20 years. So why might one historian say 91% and another nearly 75%? List two questions you would ask about how each number was made. Then decide which one you would print in a textbook, and what you would write beside it.</p></div>
+</div></section>
+
+<section class="band soft" id="words"><div class="in">
+ <h2>Ten words for running a country</h2>
+ <p>Tap a card to hear it. The mark ʻ is a quick stop in your breath. A line over a vowel means hold it longer.</p>
+ <div class="cards" id="cards"></div>
+ <div class="quiz"><div class="bar"><i id="bar"></i></div><div class="q" id="q" aria-live="polite"></div><div class="opts" id="opts"></div><div class="row" id="fb" aria-live="polite"></div><div class="row"><label><input type="checkbox" id="mute"> I can't use sound right now</label></div></div>
+</div></section>
+
+<section class="band" id="three"><div class="in">
+ <h2>Three sentences that built a kingdom</h2>
+ <p>Tap any word for its meaning. Then choose the best translation.</p>
+ <div id="lines"></div>
+ <div class="note"><h3>One word, two meanings</h3><p>The State of Hawaiʻi uses the third sentence as its motto. Its official English version is “The life of the land is perpetuated in righteousness.” The holiday that marks the day the king spoke is called <i lang="haw">Lā Hoʻihoʻi Ea</i>, usually translated as Sovereignty Restoration Day. Same word, <i lang="haw">ea</i>. What do you lose if the motto only says “life”?</p></div>
+</div></section>
+
+<section class="band koa" id="names"><div class="in">
+ <h2>Fifteen names</h2>
+ <p>The 1840 constitution lists the people who will make law beside King Kamehameha III. No law could pass without this council. Five of the fifteen are women. Tap a name to meet the person, and find all five.</p>
+ <div class="names" id="nb" lang="haw"></div>
+ <p id="nd" aria-live="polite" style="min-height:3.2em;font-size:20px">Need a hint? You already know the word <i lang="haw">wahine</i>.</p>
+ <div class="duo">
+  <blockquote>“The King shall not act without the knowledge of the Premier, nor shall the Premier act without the knowledge of the King …”<br><cite>Constitution of 1840, on the Kuhina Nui, or Premier</cite></blockquote>
+  <p>The <i lang="haw">Kuhina Nui</i> was the second most powerful person in the kingdom. Six people held the job between 1819 and 1864, and four of them were women. The constitution even says government property goes to “him (or her).” Princess Victoria Kamāmalu took the office at 17. When her brother the king died in 1863, she led the country until she proclaimed the next king that same day.</p>
+ </div>
+</div></section>
+
+<section class="band" id="first"><div class="in">
+ <h2>Which came first?</h2>
+ <p>Guess before you look. Did it happen first in the Hawaiian Kingdom or in the United States?</p>
+ <div class="first" id="fl1"></div>
+</div></section>
+
+<section class="band green" id="weigh"><div class="in">
+ <h2>So, was it ahead of its time?</h2>
+ <p>Eight facts, all true. Decide what each one tells you. You and a classmate may not agree, and you should be able to say why.</p>
+ <div class="weigh" id="wg"></div>
+ <p class="claim" id="claim" aria-live="polite"></p>
+ <div class="note"><h3>On paper</h3><p id="frame"></p><p>One more thing to argue about: “ahead” of whom? If we only compare Hawaiʻi with the United States, what do we miss?</p></div>
+ <p><a class="go btn" href="https://baeser.github.io/the-queens-riddle/gold-room/">Next room: The song list on trial</a></p>
+</div></section>
+
+<section class="band"><div class="in">
+ <details><summary>Sources</summary><ul>
+  <li><a href="https://en.wikisource.org/wiki/1840_Constitution_of_the_Kingdom_of_Hawaii">Constitution of 1840</a>, with the 1839 Declaration of Rights, in the English translation printed at Lahainaluna in 1842. All quotations from it, and the list of fifteen names, were checked against this text. Hawaiian spelling marks were added to the names.</li>
+  <li><a href="https://en.wikisource.org/wiki/1852_Constitution_of_the_Kingdom_of_Hawaii">Constitution of 1852</a>, on slavery.</li>
+  <li>The Kuhina Nui: <a href="https://ags.hawaii.gov/?p=759">Hawaiʻi State Archives</a>; <a href="https://imagesofoldhawaii.com/queen-for-a-day/">Images of Old Hawaiʻi</a> on Victoria Kamāmalu.</li>
+  <li>The Splintered Paddle: <a href="https://imagesofoldhawaii.com/kanawai-mamalahoe-law-of-the-splintered-paddle/">Images of Old Hawaiʻi</a>; Hawaiʻi State Constitution, Article IX, Section 10.</li>
+  <li>“He aupuni palapala koʻu”: <a href="https://blog.bishopmuseum.org/?p=63284">Bishop Museum</a>; <a href="https://imagesofoldhawaii.com/he-aupuni-palapala-kou/">Images of Old Hawaiʻi</a>.</li>
+  <li>The 1843 takeover and the king's words: <a href="https://kaiwakiloumoku.ksbe.edu/">Kaʻiwakīloumoku, Kamehameha Schools</a>. Meanings of <i lang="haw">ea</i>: <a href="https://pollex.eva.mpg.de/source/47/?page=2">Pukui and Elbert's dictionary, quoted in Pollex</a>.</li>
+  <li>Reading: John Kalei Laimana Jr., University of Hawaiʻi thesis, 2011; Robert Schmitt, <i>Historical Statistics of Hawaii</i>, 1977. Both figures are compared in <a href="https://www.mdpi.com/2313-5778/8/3/118">this 2024 article</a>. School numbers: <a href="https://kawaiola.news/moomeheu/ua-ao-hawaii-ke-olino-nei-malamalama/">Ka Wai Ola</a>.</li>
+  <li>School laws: <a href="https://imagesofoldhawaii.com/and-a-little-child-shall-lead-them/">Hawaiʻi, 1840</a>; <a href="https://www.nber.org/chapters/c12002.pdf">United States, 1852 to 1918</a>.</li>
+  <li>Voting: Jon Van Dyke, <a href="https://scholarspace.manoa.hawaii.edu/bitstreams/09b0e43f-c184-411f-9da0-6eb00d09276e/download">“Population, Voting, and Citizenship in the Kingdom of Hawaiʻi.”</a> Land: <a href="https://imagesofoldhawaii.com/did-missionaries-steal-the-land/">Images of Old Hawaiʻi</a>.</li>
+  <li>Labor: <a href="https://hawaii.edu/uhwo/clear/home/NaHakuamekaKauwa.html">Act for the Government of Masters and Servants, 1850</a>; its prison penalty is quoted in <a href="https://hallapproved.com/hi/cases/supreme/1899/6607786/"><i>Honomu Sugar Co. v. Sayewiz</i></a>, 1899.</li>
+  <li>Kamehameha II: <a href="https://www.nps.gov/puhe/learn/historyculture/kamehameha2.htm">National Park Service</a>; the hospital: <a href="https://kakaakomp.ksbe.edu/archives/founders/kamehameha-alii">Kamehameha Schools</a>; Kaʻahumanu: <a href="https://www.nps.gov/articles/000/queen-ka-ahumanu.htm">National Park Service</a>. Kalākaua's election: Liliuokalani, <a href="https://digital.library.upenn.edu/women/liliuokalani/hawaii/hawaii-2.html"><i>Hawaii's Story by Hawaii's Queen</i></a>, chapter 7. The hall: <a href="https://www.iolanipalace.org/?p=1641">The Friends of ʻIolani Palace</a>.</li>
+ </ul></details>
+ <details><summary>Notes for reviewers: what we would like checked</summary><ul>
+  <li>Every ʻokina, kahakō and word meaning, plus all pronunciation. The voice is synthetic.</li>
+  <li>The literacy numbers. We show the 91% and 75% estimates side by side. Is there a better way to present them?</li>
+  <li>Women in the House of Nobles. Some sources count four women in 1840. We count five on the list because we include Kekāuluohi, who was also Kuhina Nui.</li>
+  <li>Voting before 1850. Some writers argue women could vote for representatives from 1840 to 1850. Others say they never could. We say only that the 1850 law limited voting to men.</li>
+  <li>Whether the English translation “every man and every chief” hides meaning in the Hawaiian text of 1839.</li>
+  <li>Kauikeaouli's wording. Printed versions of “He aupuni palapala koʻu” differ.</li>
+  <li>The drawing. The koa staircase, portraits and niches follow published descriptions. The layout and the objects in the frames are imagined.</li>
+  <li>Whether the question “ahead of its time?” is a fair frame for this kingdom's history.</li>
+ </ul></details>
+</div></section>
+
+<script>{
+const $=i=>document.getElementById(i),KEY='grand-hall-1';let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+let au;const play=f=>{if(S.mute)return;au?.pause();au=new Audio('audio/'+f+'.mp3');au.play().catch(()=>{})};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)play(b.dataset.s)});
+
+/* the hall */
+const C40='<br><cite>Constitution of 1840</cite>';
+const P=[
+ ['Kamehameha I','1795 to 1819','Won it in war','A splintered paddle','He united the islands under one rule, finishing in 1810. He is also remembered for limiting the power of the strong over the weak. You will decode that law below.','“Kamehameha I, was the founder of the kingdom, and to him belonged all the land … though it was not his own private property.”'],
+ ['Kaʻahumanu','1819 to 1832','Said it was the late king\'s wish','A feather cape','She was Kamehameha\'s favorite wife and the first Kuhina Nui, ruling beside two kings. She pushed to end the old kapu laws and later backed Christianity and the schools.','“When Kamehameha I, died, his will was, ‘The Kingdom is Liholiho\'s, and Kaahumanu is his Minister.’”'],
+ ['Kamehameha II','1819 to 1824','Son of Kamehameha I','A shared meal','Religious law had barred men and women from eating together. In 1819 he sat down and ate with the royal women, and the old system fell. He and Queen Kamāmalu died of measles on a visit to London.'],
+ ['Kamehameha III','1825 to 1854','Brother of Kamehameha II','An open book','He became king as a boy named Kauikeaouli. His long reign brought the declaration of rights, two constitutions, an elected house, and a division of the land.','“God has also bestowed certain rights alike on all men and all chiefs, and all people of all lands.”'],
+ ['Kamehameha IV','1855 to 1863','Nephew and chosen heir','A hospital','New diseases were killing Hawaiians by the thousands. He and Queen Emma raised money for a hospital. The Queen\'s Medical Center in Honolulu still carries her title.'],
+ ['Kamehameha V','1863 to 1872','Brother of Kamehameha IV','A sealed document','He threw out the 1852 constitution and issued one that strengthened the crown and limited who could vote. He died without naming an heir, and the direct Kamehameha line of kings ended.'],
+ ['Lunalilo','1873 to 1874','Elected','A ballot box','With no heir named, the legislature had to choose a king for the first time. Lunalilo reigned about a year. He left his estate to care for elderly Hawaiians.'],
+ ['Kalākaua','1874 to 1891','Elected','A globe','Lawmakers chose him over Queen Emma, 39 votes to 6, and her supporters rioted. He became the first reigning monarch to travel around the world, and he built this Palace.'],
+ ['Liliʻuokalani','1891 to 1893','Sister and chosen heir','A crazy quilt','She was the kingdom\'s last ruler. After the overthrow she was locked in an upstairs room of this Palace, where she worked on a quilt. You will visit that room on day three.']];
+const I=[
+ '<rect width="92" height="118" fill="#17584b"/><path d="M20 104L52 52" stroke="#c9742b" stroke-width="7" stroke-linecap="round"/><path d="M50 56l-2-16 14-24 6 22-4 14ZM62 58l8-16 8-20 4 20-8 18ZM56 62l14 2-4 6Z" fill="#e39a55"/>',
+ '<rect width="92" height="118" fill="#3a1030"/><path d="M34 26q12 10 24 0l22 60q-34 24-68 0Z" fill="#d3222f"/><path d="M46 58l13 17-13 17-13-17ZM20 66l9 14-13 8ZM72 66l-9 14 13 8Z" fill="#ffcf4d"/><path d="M34 26q12 10 24 0l2 7q-14 10-28 0Z" fill="#ffcf4d"/>',
+ '<rect width="92" height="118" fill="#8a2a1d"/><path d="M0 84h92v34H0Z" fill="#e9c58d"/><path d="M14 62h52q0 30-26 30T14 62Z" fill="#5d2a10"/><ellipse cx="40" cy="62" rx="26" ry="6" fill="#cbb2d0"/><path d="M58 88q20-4 22-28l5 1q2 28-22 36ZM54 96q16 0 26-12l3 4q-10 16-28 14Z" fill="#ffcf4d"/>',
+ '<rect width="92" height="118" fill="#1d3f6e"/><path d="M8 42q20-10 38 2v52q-18-12-38-2ZM84 42q-20-10-38 2v52q18-12 38-2Z" fill="#fff"/><path d="M15 52q12-4 24 1M15 62q12-4 24 1M15 72q12-4 24 1M15 82q12-4 24 1M77 52q-12-4-24 1M77 62q-12-4-24 1M77 72q-12-4-24 1M77 82q-12-4-24 1" stroke="#1d3f6e" stroke-width="2.4" fill="none"/>',
+ '<rect width="92" height="118" fill="#8fc7dd"/><rect y="92" width="92" height="26" fill="#3f8f4d"/><path d="M12 50h68v46H12Z" fill="#fff"/><path d="M8 50l38-22 38 22Z" fill="#8c3f16"/><path d="M40 74h12v22H40Z" fill="#8c3f16"/><path d="M20 60h11v13H20ZM61 60h11v13H61ZM41 56h10v10H41ZM20 80h11v11H20ZM61 80h11v11H61Z" fill="#1d3f6e"/>',
+ '<rect width="92" height="118" fill="#4b1232"/><path d="M20 18h52v70H20Z" fill="#fff"/><path d="M27 30h38M27 39h38M27 48h30M27 57h38M27 66h24" stroke="#4b1232" stroke-width="2.6"/><path d="M52 84l-5 22 11-6 9 7-3-22Z" fill="#ffcf4d"/><circle cx="58" cy="82" r="13" fill="#d3222f"/>',
+ '<rect width="92" height="118" fill="#d98a1e"/><path d="M40 22l22-6 9 32-22 6Z" fill="#fff"/><path d="M46 32l8 7 9-15" stroke="#0f5a4c" stroke-width="4" fill="none"/><path d="M14 56h64v44H14Z" fill="#5d2a10"/><path d="M14 56h64v9H14Z" fill="#7a3312"/><path d="M32 58h32v4H32Z" fill="#1c0a03"/>',
+ '<rect width="92" height="118" fill="#f4bd2b"/><path d="M46 90v14M26 106h40" stroke="#5d2a10" stroke-width="7"/><circle cx="46" cy="54" r="33" fill="#1f6fa3"/><path d="M24 36q12-14 22-8 4 10-8 12-2 14-12 12ZM52 50q14-6 22 2-2 20-16 26-2-12-8-16ZM30 66q8 2 8 14-10-2-13-10Z" fill="#4da35a"/><path d="M13 54a33 33 0 0 1 66 0" transform="rotate(66 46 54)" fill="none" stroke="#5d2a10" stroke-width="5"/>',
+ '<rect width="92" height="118" fill="#2c0a1e"/><path d="M10 14h36l-8 30H10Z" fill="#d3222f"/><path d="M46 14h36v24l-44 6Z" fill="#ffcf4d"/><path d="M10 44h28l10 28-38 8Z" fill="#1d5c40"/><path d="M38 44l44-6v34l-34 0Z" fill="#7b3f98"/><path d="M10 80l38-8 4 32H10Z" fill="#e58fa8"/><path d="M48 72h34v32H52Z" fill="#1f6fa3"/><path d="M46 14l-8 30 10 28 4 32M10 44h28l44-6M10 80l38-8h34" stroke="#fff" stroke-width="2.4" stroke-dasharray="5 3" fill="none"/>'];
+const X=[28,136,244,352,554,756,864,972,1080];
+$('frames').innerHTML=P.map((p,i)=>`<g class="fr" data-i="${i}" transform="translate(${X[i]+(i==4?0:5)} ${i==4?76:94}) scale(${i==4?1:.88})"><title>${p[0]}: ${p[3]}</title><rect class="ed" x="-9" y="-9" width="110" height="136"/><rect x="-3" y="-3" width="98" height="124" fill="#5d2a10"/>${I[i]}</g>`).join('');
+$('niches').innerHTML=X.filter((x,i)=>i!=4&&i!=3&&i!=5).map((x,i)=>{const c=['#1f6fa3','#d3222f','#ffcf4d','#fff','#7b3f98','#d98a1e'][i];return `<g transform="translate(${x+4} 250)"><path d="M0 134V42a42 42 0 0 1 84 0v92Z" fill="#6fa893"/><path d="M8 134V44a34 34 0 0 1 68 0v90Z" fill="#417b69"/><rect x="-6" y="132" width="96" height="10" fill="#f6fbf8"/><path d="${i%2?'M32 56h20q-6 14 8 30 12 34-10 46H34q-22-12-10-46 14-16 8-30Z':'M34 48h16v14q24 12 18 42-4 20-14 28H30q-10-8-14-28-6-30 18-42Z'}" fill="${c}"/><path d="M20 96q22 12 44 0" stroke="#062a24" stroke-width="4" fill="none" opacity=".5"/></g>`}).join('');
+$('steps').innerHTML=Array.from({length:9},(_,i)=>{const y=286+i*30,w=172+i*12.4,x=600-w/2;return `<path d="M${x} ${y}h${w}v12h-${w}Z" fill="#d0803f"/><path d="M${x-2} ${y+12}h${w+4}v18h-${w+4}Z" fill="#8c3f16"/><path d="M${600-w*.27} ${y}h${w*.54}v12h-${w*.54}Z" fill="#d3222f"/><path d="M${600-w*.27} ${y+12}h${w*.54}v18h-${w*.54}Z" fill="#8f1420"/>`}).join('');
+$('tabs').innerHTML=P.map((p,i)=>`<button data-i="${i}">${p[0]}</button>`).join('');
+const look=i=>{const p=P[i];$('say').innerHTML=`<div><h3>${p[0]}</h3><p>${p[1]}</p><p><b>How ${i==1||i==8?'she':'he'} came to power:</b> ${p[2]}</p><p><b>In the frame:</b> ${p[3]}</p></div><div><p>${p[4]}</p>${p[5]?`<blockquote>${p[5]}${C40}</blockquote>`:''}</div>`;document.querySelectorAll('.fr').forEach((g,j)=>g.classList.toggle('on',j==i));document.querySelectorAll('#tabs button').forEach((g,j)=>g.setAttribute('aria-pressed',j==i))};
+for(const x of['frames','tabs'])$(x).onclick=e=>{const g=e.target.closest('[data-i]');if(g)look(+g.dataset.i)};look(0);
+
+/* syllables */
+$('syl').innerHTML=['','h','k','l','m','n','p','w'].map(c=>`<tr>${[...'aeiou'].map(v=>c+v=='wu'?'<td></td>':`<td><button lang="haw" data-y="${c+v}">${c+v}</button></td>`).join('')}</tr>`).join('');
+const SP=[['lima','lima',['li','ma'],'five, or hand'],['pono','pono',['po','no'],'what is right'],['wahine','wahine',['wa','hi','ne'],'woman'],['palapala','palapala',['pa','la','pa','la'],'writing'],['n1','Kamehameha',['ka','me','ha','me','ha'],'the first king\'s name']];
+let sp=0,at=0;
+const spell=(snd)=>{const w=SP[sp];if(!w){$('sph').textContent='You can read Hawaiian syllables';$('spq').textContent='Now try the names in the frames above. Say them one piece at a time: Ka-lā-ka-ua. Li-li-ʻu-o-ka-la-ni.';$('slots').innerHTML='';$('spf').textContent='';$('spb').innerHTML='<button id="spr">Start over</button><button data-s="n4">Hear Kalākaua</button><button data-s="n3">Hear Liliʻuokalani</button>';$('spr').onclick=()=>{sp=at=0;spell()};return}
+ $('spq').innerHTML=S.mute?`Word ${sp+1} of ${SP.length}. Find the pieces of <b lang="haw">${w[1]}</b> in the chart, in order.`:`Word ${sp+1} of ${SP.length}. Listen, then tap the pieces in the chart, in order.`;
+ $('slots').innerHTML=w[2].map((s,i)=>`<span>${i<at?s:'&nbsp;'}</span>`).join('');
+ $('spb').innerHTML=at==w[2].length?'<button class="go" id="spn">Next word</button>':S.mute?'':`<button class="go" data-s="${w[0]}">Play the word</button>`;
+ if(at==w[2].length){$('spf').innerHTML=`<b>Yes. <span lang="haw">${w[1]}</span></b> means ${w[3]}.`.replace('means the first','is the first');$('spn').onclick=()=>{sp++;at=0;$('spf').textContent='';spell();if(SP[sp])play(SP[sp][0])}}};
+$('syl').onclick=e=>{const b=e.target.closest('[data-y]');if(!b)return;const w=SP[sp],y=b.dataset.y;
+ document.querySelectorAll('.syl .hit').forEach(x=>x.classList.remove('hit'));b.classList.add('hit');
+ if(w&&at<w[2].length&&y==w[2][at]){at++;const d=at==w[2].length;$('spf').textContent='';spell();play(d?w[0]:'s-'+y)}else{play('s-'+y);if(w&&at<w[2].length)$('spf').textContent=`That is “${y}.” Keep listening for piece ${at+1}.`}};
+spell();
+
+/* words */
+const W=[['aupuni','aupuni','kingdom, government'],['palapala','palapala','writing, document'],['kanawai','kānāwai','law'],['ea','ea','life, breath; self-rule'],['aina','ʻāina','land'],['pono','pono','what is right'],['kou','koʻu','my, mine'],['wahine','wahine','woman'],['kama','kama','child'],['ala','ala','road, path']];
+$('cards').innerHTML=W.map(w=>`<button data-s="${w[0]}"><span class="haw" lang="haw">${w[1]}</span><span>${w[2]}</span></button>`).join('');
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const others=(w,k)=>mix(W.filter(x=>x!==w)).slice(0,3).map(x=>x[k]),h=t=>`<span class="haw" lang="haw">${t}</span>`;
+const make=()=>{const Q=W.map((w,i)=>i%3==1?{q:`Which word means “${w[2]}”?`,o:mix([w[1],...others(w,1)]),a:w[1],haw:1,after:w[0]}:i%3==2?{q:'What did you hear?',alt:`What does this mean?${h(w[1])}`,s:w[0],o:mix([w[2],...others(w,2)]),a:w[2],t:`${w[1]} means ${w[2]}.`}:{q:`What does this mean?${h(w[1])}`,s:w[0],o:mix([w[2],...others(w,2)]),a:w[2]});
+ Q.push({q:`<span lang="haw">Kou</span> means “your.” <span lang="haw">Koʻu</span> means “my.” What makes the difference?`,o:mix(['The quick stop, written ʻ','The word order','A capital letter']),a:'The quick stop, written ʻ',t:'Leave out one small mark and a king gives his kingdom away.'});return Q};
+let Q,done,total;
+const start=()=>{const m=make();Q=[...mix(m.slice(0,10)),...m.slice(10)];done=0;total=Q.length;ask(false)};
+const ask=(snd=true)=>{$('bar').style.width=done/total*100+'%';const c=Q[0];$('fb').innerHTML='';
+ if(!c){$('q').innerHTML='You know enough to read a king\'s own words.';$('opts').innerHTML='';$('fb').innerHTML='<a class="go btn" href="#three">Go to the three sentences</a><button id="again">Practice again</button>';$('again').onclick=start;return}
+ $('q').innerHTML=(S.mute&&c.alt||c.q)+(c.s&&!S.mute?` <button class="go" data-s="${c.s}">Play sound</button>`:'');
+ $('opts').innerHTML=c.o.map(o=>`<button ${c.haw?'lang="haw"':''}>${o}</button>`).join('');if(snd&&c.s)play(c.s)};
+$('opts').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const c=Q.shift(),ok=b.textContent==c.a;
+ for(const x of $('opts').children){x.disabled=true;if(x.textContent==c.a)x.classList.add('y')}if(ok)done++;else{b.classList.add('n');Q.push(c)}
+ if(c.after)play(c.after);$('bar').style.width=done/total*100+'%';
+ $('fb').innerHTML=`<button class="go" id="nx">Next</button><span><b>${ok?'Yes.':'Not yet. This one will come back.'}</b> ${c.t||''}</span>`;$('nx').onclick=()=>ask();$('nx').focus({preventScroll:true})};
+$('mute').checked=!!S.mute;$('mute').onchange=e=>{S.mute=e.target.checked;keep();spell();if(Q[0]&&!$('nx'))ask(false)};start();
+
+/* sentences */
+const L=[
+ ['d1','The Law of the Splintered Paddle, 1797','As a young chief, Kamehameha chased some fishermen. His leg caught in the rocks, and one man hit him on the head so hard that the paddle broke. Years later the men were brought before him. He pardoned them, and proclaimed this:',
+  [['E','let'],['hele','go'],['ka','the'],['ʻelemakule,','old man'],['ka','the'],['luahine,','old woman'],['a me','and'],['ke','the'],['kama,','child'],['a','and'],['moe','lie down'],['i','on'],['ke','the'],['ala','road']],
+  ['Let the old, the women and the children stay off the road','Let the old man, the old woman and the child go and lie down on the road','Let the old teach the child to walk the road'],{1:'The next line promises that no one will harm them. Imagine a country safe enough to nap beside the road. A version of this law is in Hawaiʻi\'s state constitution today.'}],
+ ['d2','Kamehameha III, 1825','The new king was a boy of about 11. The chiefs had gathered, and he told them what kind of country he wanted:',
+  [['He','a'],['aupuni','kingdom'],['palapala','writing, learning'],['koʻu','mine']],
+  ['My kingdom is on this map','My book is about a kingdom','Mine is a kingdom of reading and writing'],{2:'Look back at the numbers. Within six years, his people had filled more than a thousand schools.'}],
+ ['d3','Kamehameha III, July 31, 1843','In February, a British captain, George Paulet, had seized the kingdom by threatening to fire on Honolulu. The king protested to London in writing. Five months later a British admiral gave the country back. That day the king said:',
+  [['Ua mau','lasts, has continued'],['ke','the'],['ea','life, breath; self-rule'],['o','of'],['ka','the'],['ʻāina','land'],['i','in, because of'],['ka','the'],['pono','what is right']],
+  ['The life of the land lasts in what is right','The land belongs to the strong','The self-rule of the land lasts because of what is right'],{0:'That is close to the state motto. Now look at <i lang="haw">ea</i> again. There is a second good answer here. Can you find it?',2:'Many Hawaiian speakers and historians read it this way, since the king had just gotten his country back. There is a second good answer here. Can you find it?'}]];
+$('lines').innerHTML=L.map((l,i)=>`<div class="ln"><h3>${l[1]}</h3><p>${l[2]}</p><div class="haw" lang="haw">${l[3].map((w,j)=>`<button class="w" data-l="${i}" data-w="${j}" aria-expanded="false"><span>${w[0]}</span></button>`).join('')}</div><div class="row"><button data-s="${l[0]}">Hear it</button></div><div class="pick">${l[4].map((o,j)=>`<button data-p="${i}" data-o="${j}">${o}</button>`).join('')}</div><p id="k${i}" aria-live="polite"></p></div>`).join('');
+$('lines').onclick=e=>{const w=e.target.closest('.w'),p=e.target.closest('[data-p]');
+ if(w){const o=w.querySelector('small');if(o)o.remove();else w.insertAdjacentHTML('beforeend',`<small lang="en">${L[w.dataset.l][3][w.dataset.w][1]}</small>`);w.setAttribute('aria-expanded',!o)}
+ if(p){const m=L[p.dataset.p][5][p.dataset.o];p.classList.add(m?'y':'n');const both=p.parentNode.querySelectorAll('.y').length==2;$('k'+p.dataset.p).innerHTML=m?`<b>Yes.</b> ${both?'You have found both. One word, <i lang="haw">ea</i>, carries life and self-rule together, and English makes you choose.':m}`:'Tap the words above and try again.'}};
+
+/* fifteen names */
+const F=[['Kekāuluohi',1,'The Kuhina Nui. She signed this constitution beside the King. Her son Lunalilo would one day be elected king.'],['Hoapiliwahine',1,'A widow of Kamehameha I. Her name here means “Hoapili\'s wife.” Hoapili was governor of Maui.'],['Kuakini',0,'Governor of Hawaiʻi Island and a brother of Kaʻahumanu.'],['Kekauʻōnohi',1,'A granddaughter of Kamehameha I. She became governor of Kauaʻi.'],['Kahekili',0,'A chief and one of the first members of the council.'],['Pākī',0,'A high chief, married to Kōnia, who also has a seat here.'],['Kōnia',1,'A granddaughter of Kamehameha I. She raised the future Queen Liliʻuokalani as her own daughter.'],['Keohokālole',1,'The mother of two future rulers, Kalākaua and Liliʻuokalani. Both were small children in 1840.'],['Leleiōhoku',0,'A young chief who later governed Hawaiʻi Island.'],['Kekūanaōʻa',0,'Governor of Oʻahu, and father of Kamehameha IV and Kamehameha V.'],['Kealiʻiahonui',0,'A son of the last independent king of Kauaʻi.'],['Kanaʻina',0,'Kekāuluohi\'s husband and the father of Lunalilo.'],['Keoni ʻĪʻī',0,'Better known as John Papa ʻĪʻī, a royal adviser who later wrote down much of what he had seen.'],['Keoni Ana',0,'Also called John Young II. His father was a British sailor who became an adviser to Kamehameha I.'],['Haʻalilio',0,'Two years later he sailed as a diplomat to win recognition of Hawaiʻi\'s independence abroad.']];
+$('nb').innerHTML=F.map((f,i)=>`<button data-i="${i}">${f[0]}</button>`).join('');
+$('nb').onclick=e=>{const b=e.target.closest('button');if(!b)return;const f=F[b.dataset.i];b.classList.add(f[1]?'f':'m');const n=$('nb').querySelectorAll('.f').length;$('nd').innerHTML=`<b lang="haw">${f[0]}.</b> ${f[2]} <b>${n==5?'You found all five women. In 1840, how many women were in the U.S. Congress? None. The first took her seat in 1917.':n+' of 5 women found.'}</b>`};
+
+/* which came first */
+const G=[['A written national constitution',1,'United States, 1788. Hawaiʻi, 1840.','American ideas were one influence on Hawaiʻi\'s constitution. Its rule about sharing power with a Kuhina Nui was Hawaiian.'],['Women with seats in the national lawmaking body',0,'Hawaiʻi, 1840. United States, 1917.','There is a catch. The Hawaiian women were chiefs who were named to their seats. Jeannette Rankin of Montana was elected.'],['A law that children must go to school',0,'Hawaiʻi, 1840. First U.S. state, 1852.','Massachusetts was first in the United States. Mississippi was last, in 1918.'],['A constitution that bans slavery across the whole nation',0,'Hawaiʻi, 1852. United States, 1865.','Hawaiʻi\'s said that any enslaved person who entered its territory “shall be free.”'],['Women voting nationwide',1,'United States, 1920.','The kingdom limited voting to men in 1850 and was overthrown in 1893 without changing that. Women in Hawaiʻi won the vote with the 19th Amendment, when the islands were a U.S. territory.']];
+$('fl1').innerHTML=G.map((g,i)=>`<div><p>${g[0]}</p><div class="row"><button data-g="${i}" data-o="0">Hawaiʻi</button><button data-g="${i}" data-o="1">United States</button></div><span id="g${i}" aria-live="polite"></span></div>`).join('');
+$('fl1').onclick=e=>{const b=e.target.closest('[data-g]');if(!b)return;const g=G[b.dataset.g];for(const x of b.parentNode.children){x.classList.toggle('y',+x.dataset.o==g[1]);x.classList.toggle('n',+x.dataset.o!=g[1])}$('g'+b.dataset.g).innerHTML=`<b>${+b.dataset.o==g[1]?'Yes.':'Surprise.'} ${g[2]}</b> ${g[3]}`};
+
+/* verdict */
+const V=[['1797','The Law of the Splintered Paddle protects the old, women and children on the road.'],['1840','Commoners and chiefs have the same rights to “life, limb, liberty, freedom from oppression.”'],['1840','Five women, all of them chiefs, sit on the council that makes the laws.'],['1840','Children from 4 to 14 must go to school, and lessons are in Hawaiian.'],['1850','A new law gives the vote to men only.'],['1850','A labor law binds workers to contracts. Those who refuse to finish can be jailed at hard labor.'],['1850s','After the land is divided, about 8,200 ordinary Hawaiians receive less than 1% of it.'],['1864','A new constitution says voters must own property, and younger voters must be able to read. The property rule lasts ten years.']];
+$('wg').innerHTML=V.map((v,i)=>`<div id="v${i}"><b>${v[0]}</b><p>${v[1]}</p><select data-i="${i}" aria-label="What does this fact tell you?"><option value="">Decide</option><option value="a">Ahead of its time</option><option value="b">Not ahead</option><option value="c">It depends</option></select></div>`).join('');
+const tally=()=>{const n={a:0,b:0,c:0};V.forEach((_,i)=>{const x=S.v?.[i]||'';$('v'+i).className=x;$('v'+i).querySelector('select').value=x;if(x)n[x]++});const t=n.a+n.b+n.c;
+ $('claim').textContent=t<8?`${t} of 8 decided.`:`Your count: ${n.a} ahead, ${n.b} not ahead, ${n.c} it depends. Counting is not the same as weighing. Which one fact matters most?`;
+ $('frame').textContent=`“The Hawaiian Kingdom ${t<8||n.a==n.b?'was / was not':n.a>n.b?'was':'was not'} ahead of its time. The fact that matters most is … Someone could disagree by pointing to … I still hold my position because …”`};
+$('wg').onchange=e=>{(S.v??={})[e.target.dataset.i]=e.target.value;keep();tally()};tally();
+}</script>
+</body>
+</html>
