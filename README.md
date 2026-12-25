@@ -1,4 +1,6 @@
-# Five rooms of ʻIolani Palace
+# ʻIolani Palace: Royal Chronicles
+
+https://baeser.github.io/iolani-palace-royal-chronicles/
 
 Short interactive history lessons for grade 9, each set in one room of ʻIolani Palace in Honolulu.
 
