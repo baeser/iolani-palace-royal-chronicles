@@ -16,7 +16,7 @@ Short interactive history lessons for grade 9, each set in one room of ʻIolani 
 | Imprisonment Room | `imprisonment-room/` | The Queen's riddle (1895) |
 | For Teachers | `teachers/` | Plans, times, what to look for |
 
-Working draft and an independent teacher project, not an official Palace website. The Hawaiian audio is a computer voice and will be replaced by a fluent speaker.
+Working draft and an independent teacher project, not an official Palace website. The Hawaiian audio is a computer voice and will be replaced by a fluent speaker. The Queen's song in the Imprisonment Room is text only until then.
 
 No build step: each folder's `index.html`, `audio/`, `fonts/` and (Grand Hall and Blue Room) `img/` are the whole page. No logins. Progress saves only in the student's own browser.
 

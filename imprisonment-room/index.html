@@ -55,7 +55,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <div class="top">
   <h1>The Queen’s riddle</h1>
   <p>In March 1895, a queen locked inside her own palace wrote a love song with a riddle in it. Learn ten Hawaiian words, decode her chorus, and make your own case for who it was about.</p>
-  <p class="draft">Working draft for review. The Hawaiian you hear is a computer voice, standing in until a fluent speaker can record it.</p>
+  <p class="draft">Working draft for review. The single words have a computer voice for now. The Queen’s song is text only until a fluent speaker can record it.</p>
  </div>
  <svg id="room" viewBox="0 0 1200 600" role="group" aria-label="Drawing of the Queen's room, with six places to look">
   <defs>
@@ -162,6 +162,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
 <section class="band" id="song"><div class="in">
  <h2>Decode the chorus</h2>
  <p>The song is <i lang="haw">Kuʻu Pua i Paoakalani</i>, dated March 20, 1895. Two places matter: <b>Uluhaimalama</b> is the garden her prison flowers came from. <b>Paoakalani</b> was her home in Waikīkī. Tap any word for its meaning, then choose the line that fits best.</p>
+ <p>The song has no recording here yet. It is waiting for a fluent speaker. Until then, read each line aloud yourself, slowly.</p>
  <div id="lines"></div>
  <div class="note"><h3>A choice the Queen made</h3><p>She translated this song into English herself. In Hawaiian, the last line puts the flower in the <i lang="haw">laʻi</i>, the calm, of Paoakalani. In her English, it blooms in the “fields.” What gets lost when calm turns into fields? Why might calm matter to someone writing from that room?</p></div>
 </div></section>
@@ -174,7 +175,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
 </style>
 <section class="band wine" id="riddle"><div class="in">
  <h2>So who is the flower?</h2>
- <div class="last"><p class="haw" lang="haw">Nane ʻia mai ana kuʻu aloha</p><p>In the last verse she turns the song into a riddle. You know <i lang="haw">nane</i>, <i lang="haw">kuʻu</i> and <i lang="haw">aloha</i>. The Queen's English: “Now name to me the one I love.”</p><div class="row"><button data-s="l5">Hear the line</button></div>
+ <div class="last"><p class="haw" lang="haw">Nane ʻia mai ana kuʻu aloha</p><p>In the last verse she turns the song into a riddle. You know <i lang="haw">nane</i>, <i lang="haw">kuʻu</i> and <i lang="haw">aloha</i>. The Queen's English: “Now name to me the one I love.”</p>
  <p>One clue is in the dictionary. <i lang="haw">Pua</i> means flower, and it also means a child or descendant. Here are three answers people have given.</p></div>
  <div class="read" id="read"></div>
  <p class="claim" id="claim"></p>
@@ -204,7 +205,7 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
   <li>The quilt: <a href="https://www.iolanipalace.org/?p=232594">The Friends of ʻIolani Palace, 2023</a>. The song as a message to her people: <a href="https://kaahelehawaii.com/2021/04">Kaʻahele Hawaiʻi</a>.</li>
  </ul></details>
  <details><summary>Notes for reviewers: what we would like checked</summary><ul>
-  <li>Every ʻokina, kahakō and word meaning, plus all pronunciation. The voice is synthetic and its ʻokina was added by hand.</li>
+  <li>Every ʻokina, kahakō and word meaning, plus the pronunciation of the ten single words. That voice is synthetic and its ʻokina was added by hand. The song itself has no audio. Who should record it?</li>
   <li>Who carried the flowers. Many accounts say “young Johnny Wilson.” He was 23, and in the chapter where the Queen describes the flowers she does not name a carrier.</li>
   <li>Eveline Wilson. Later accounts call her a loyal companion. The Queen's memoir says she passed information to her husband. Is our wording fair to her?</li>
   <li>The quilt's center block. Published descriptions disagree on whether it says “here” or “there.”</li>
@@ -260,7 +261,7 @@ const L=[
  ['l2',[['O','of'],['ka','the'],['uka','uplands'],['o','of'],['Uluhaimalama','her garden']],['By the sea at Uluhaimalama','Of the uplands of Uluhaimalama','Beside the riddle of Uluhaimalama'],1,'That grew at Uluhaimalama'],
  ['l3',[['ʻAʻole','not'],['naʻe','but, yet'],['hoʻi','(adds force)'],['e','(marks the verb)'],['like','alike']],['Everyone likes them','They are all exactly alike','But none is the same'],2,'But none of those could be compared'],
  ['l4',[['Me','as, with'],['kuʻu','my dear'],['pua','flower'],['i','in'],['ka','the'],['laʻi','calm'],['o','of'],['Paoakalani','her home']],['As my own flower in the calm of Paoakalani','As the noise of the crowd at Paoakalani','As the beauty of the palace'],0,'To my flower that blooms in the fields of Paoakalani']];
-$('lines').innerHTML=L.map((l,i)=>`<div class="ln"><div class="haw" lang="haw">${l[1].map((w,j)=>`<button class="w" data-l="${i}" data-w="${j}" aria-expanded="false"><span>${w[0]}</span></button>`).join('')}</div><div class="row"><button data-s="${l[0]}">Hear the line</button></div><div class="pick">${l[2].map((o,j)=>`<button data-p="${i}" data-o="${j}">${o}</button>`).join('')}</div><p class="queen" id="k${i}" aria-live="polite"></p></div>`).join('');
+$('lines').innerHTML=L.map((l,i)=>`<div class="ln"><div class="haw" lang="haw">${l[1].map((w,j)=>`<button class="w" data-l="${i}" data-w="${j}" aria-expanded="false"><span>${w[0]}</span></button>`).join('')}</div><div class="pick">${l[2].map((o,j)=>`<button data-p="${i}" data-o="${j}">${o}</button>`).join('')}</div><p class="queen" id="k${i}" aria-live="polite"></p></div>`).join('');
 $('lines').onclick=e=>{const w=e.target.closest('.w'),p=e.target.closest('[data-p]');
  if(w){const o=w.querySelector('small');if(o)o.remove();else w.insertAdjacentHTML('beforeend',`<small lang="en">${L[w.dataset.l][1][w.dataset.w][1]}</small>`);w.setAttribute('aria-expanded',!o)}
  if(p){const l=L[p.dataset.p],ok=+p.dataset.o==l[3];p.classList.add(ok?'y':'n');$('k'+p.dataset.p).innerHTML=ok?`The Queen's own English: <i>“${l[4]}”</i>`:'Tap the words above and try again.'}};
