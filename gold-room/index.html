@@ -43,13 +43,13 @@ h1{font-size:clamp(42px,7.4vw,80px)}.top p{font-size:20px;line-height:1.45}.top 
 nav{position:sticky;top:0;z-index:5;background:var(--wine);color:#fff;display:flex;gap:4px;overflow-x:auto;padding:0 max(3vw,8px)}
 nav a{flex:none;padding:12px;text-decoration:none;font-weight:600;font-size:16px}nav a:hover{text-decoration:underline}
 @media(max-width:640px){.top{grid-template-columns:minmax(0,1fr)}}
-nav.rooms{position:static;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding:0;background:#1b070d;color:#fff;overflow:visible}
-nav.rooms a{padding:0 8px;min-height:46px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:600;line-height:1.2;text-align:center;text-decoration:none}
+nav.rooms{position:static;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:0;padding:0;background:#1b070d;color:#fff;overflow:visible}
+nav.rooms a{padding:0 6px;min-height:46px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:600;line-height:1.2;text-align:center;text-decoration:none}
 nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);text-decoration:none}nav.rooms a:focus-visible{outline:3px solid #fff;outline-offset:-5px}nav.rooms a[aria-current]:focus-visible{outline-color:var(--t)}
-@media(max-width:700px){nav.rooms{grid-template-columns:repeat(3,minmax(0,1fr))}nav.rooms a{padding:0 4px;min-height:44px}}
-@media(min-width:721px) and (min-height:560px){nav.rooms{position:sticky;top:0;z-index:6}nav:not(.rooms){top:46px}html{scroll-padding-top:110px}}
+@media(max-width:900px){nav.rooms{grid-template-columns:repeat(3,minmax(0,1fr))}nav.rooms a{padding:0 4px;min-height:44px}}
+@media(min-width:901px) and (min-height:560px){nav.rooms{position:sticky;top:0;z-index:6}nav:not(.rooms){top:46px}html{scroll-padding-top:110px}}
 </style>
-<nav class="rooms" aria-label="Rooms of the Palace"><a href="../" title="Welcome page" style="--c:#0b2146;--t:#fff">Front Door</a><a href="../grand-hall/" title="Ahead of its time?" style="--c:#0f5a4c;--t:#fff">Grand Hall</a><a href="../gold-room/" title="The song list on trial" style="--c:#f4bd2b;--t:#2c0a1e" aria-current="page">Gold Room</a><a href="../library/" title="Whose book is it?" style="--c:#9c4a12;--t:#fff">Library</a><a href="../throne-room/" title="Struck from the record" style="--c:#a81522;--t:#fff">Throne Room</a><a href="../upstairs-room/" title="The Queen’s riddle" style="--c:#4b1232;--t:#fff">Upstairs Room</a></nav>
+<nav class="rooms" aria-label="Rooms of the Palace"><a href="../" title="Welcome page" style="--c:#0b2146;--t:#fff">Front Door</a><a href="../grand-hall/" title="Ahead of its time?" style="--c:#0f5a4c;--t:#fff">Grand Hall</a><a href="../gold-room/" title="The song list on trial" style="--c:#f4bd2b;--t:#2c0a1e" aria-current="page">Gold Room</a><a href="../dining-room/" title="A seat in the middle" style="--c:#b5365a;--t:#fff">Dining Room</a><a href="../library/" title="Whose book is it?" style="--c:#9c4a12;--t:#fff">Library</a><a href="../blue-room/" title="The paper no one would sign" style="--c:#1c5fa8;--t:#fff">Blue Room</a><a href="../throne-room/" title="Struck from the record" style="--c:#a81522;--t:#fff">Throne Room</a><a href="../imprisonment-room/" title="The Queen’s riddle" style="--c:#4b1232;--t:#fff">Imprisonment Room</a><a href="../teachers/" title="Timings, answers and discussion notes" style="--c:#3b3f4a;--t:#fff">For Teachers</a></nav>
 <header class="gold">
  <div class="top">
   <h1>The song list on trial</h1>
@@ -181,15 +181,15 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
 <section class="band" id="after"><div class="in">
  <h2>The kingdom fell. The anthem is still sung.</h2>
  <div class="two">
-  <div><p>In 1887, Kalākaua was forced to sign a constitution that took away most of his power. In 1893, his sister Liliʻuokalani was overthrown. One member of the committee behind the overthrow was W. R. Castle, the same lawyer who had prosecuted the hula program ten years earlier.</p>
+  <div><p>In 1887, Kalākaua was forced to sign a constitution that took away most of his power. In 1893, his sister Liliʻuokalani was overthrown, with U.S. troops ashore. One member of the committee behind the overthrow was W. R. Castle, the same lawyer who had prosecuted the hula program ten years earlier.</p>
   <p>In 1896, the new government made English the language of instruction in every school. By 1902, no school was teaching in Hawaiian.</p>
   <p>The music lasted. In 1967, <i lang="haw">Hawaiʻi Ponoʻī</i> became the official song of the State of Hawaiʻi. Its third verse still calls out to the <i lang="haw">lāhui</i>, the nation. Hawaiʻi's best-known hula festival, the Merrie Monarch, is named for Kalākaua.</p>
-  <p><a class="go btn" href="../library/">Next room: Whose book is it?</a></p></div>
+  <p><a class="go btn" href="../dining-room/">Next room: A seat in the middle</a></p></div>
   <div class="note"><h3>On paper</h3><p class="exit">A U.S. state's official song tells people to look to a Hawaiian king. What does that tell you about what the overthrow did, and did not, end?</p><p>Use one Hawaiian word from the anthem and one fact from the trial.</p></div>
  </div>
  <details><summary>Sources</summary><ul>
   <li><a href="https://www.courtlistener.com/opinion/6606960/the-king-v-grieve/"><i>The King v. Grieve</i></a>, 6 Haw. 740 (April 4, 1883). All evidence card quotations come from this opinion and its headnotes.</li>
-  <li>Background on the case: Paul F. Nahoa Lucas, <a href="https://evols.library.manoa.hawaii.edu/server/api/core/bitstreams/2655e77d-d74c-4817-9b63-d06e3b9e93ee/content">“E Ola Mau Kākou I Ka ʻŌlelo Makuahine”</a>. On hula maʻi in the program: <a href="https://fluxhawaii.com/from-the-top/">Flux Hawaii</a>.</li>
+  <li>Background on the case: Paul F. Nahoa Lucas, <a href="https://core.ac.uk/download/pdf/5014699.pdf">“E Ola Mau Kākou I Ka ʻŌlelo Makuahine”</a>. It is our source for the conviction in the lower court. On hula maʻi in the program: <a href="https://fluxhawaii.com/from-the-top/">Flux Hawaii</a>.</li>
   <li>Liliuokalani, <a href="https://digital.library.upenn.edu/women/liliuokalani/hawaii/hawaii-2.html"><i>Hawaii's Story by Hawaii's Queen</i></a> (Boston: Lee and Shepard, 1898), chapters 7, 8 and 16. Quotations were checked against this text.</li>
   <li>Hula law: <a href="https://archives.starbulletin.com/2006/04/16/features/story01.html">Honolulu Star-Bulletin, 2006</a> (1830 edict); <a href="https://blog.bishopmuseum.org/nupepa/law-restricting-hula-performances-1859/">Bishop Museum</a> (1859 law).</li>
   <li>Anthem text: <a href="https://www.iolanipalace.org/hawaiiponoi/">The Friends of ʻIolani Palace</a>. First performance: <a href="https://www.huapala.org/Hawaii/Hawaii_Ponoi.html">Huapala</a>. Melody: <a href="https://hymnary.org/hymn/MH1899/page/33"><i>The Morning Hour</i></a> (1896), page 33, moved down one step.</li>
@@ -200,7 +200,7 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
   <li>Every ʻokina, kahakō and word meaning, plus all pronunciation. The voice is synthetic.</li>
   <li>How we describe hula maʻi to 14-year-olds. Is it accurate, respectful and enough?</li>
   <li>Our word-by-word reading of the anthem, especially <i lang="haw">ponoʻī</i> and <i lang="haw">na kāua e pale</i>.</li>
-  <li>Who was charged. One bibliography says pressman John Auld was charged with Grieve. A law article says only Grieve was charged. We name only Grieve.</li>
+  <li>Who was charged. The <i>Hawaiian Gazette</i> of March 7, 1883, says William Auld was charged alongside Grieve, for publishing the program. Paul Lucas writes that only Grieve was charged. We name only Grieve. Which is right?</li>
   <li>Whether playing the anthem's melody alone, on synthesized strings, is appropriate.</li>
   <li>The room drawing. The gold drapes and green trim follow published descriptions. The banjo is drawn from the King's own, which the Palace displays in a different room. The arrangement, the other instruments and the round seat are imagined.</li>
  </ul></details>

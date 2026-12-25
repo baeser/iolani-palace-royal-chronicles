@@ -70,15 +70,15 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
 @media(max-width:720px){.sides,.look #say{grid-template-columns:minmax(0,1fr)}.stmt button{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:330px){.tiles{grid-template-columns:minmax(0,1fr)}}
 
-nav.rooms{position:static;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding:0;background:#1b070d;color:#fff;overflow:visible}
-nav.rooms a{padding:0 8px;min-height:46px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:600;line-height:1.2;text-align:center;text-decoration:none}
+nav.rooms{position:static;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:0;padding:0;background:#1b070d;color:#fff;overflow:visible}
+nav.rooms a{padding:0 6px;min-height:46px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:600;line-height:1.2;text-align:center;text-decoration:none}
 nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);text-decoration:none}nav.rooms a:focus-visible{outline:3px solid #fff;outline-offset:-5px}nav.rooms a[aria-current]:focus-visible{outline-color:var(--t)}
-@media(max-width:700px){nav.rooms{grid-template-columns:repeat(3,minmax(0,1fr))}nav.rooms a{padding:0 4px;min-height:44px}}
-@media(min-width:721px) and (min-height:560px){nav.rooms{position:sticky;top:0;z-index:6}nav:not(.rooms){top:46px}html{scroll-padding-top:110px}}
+@media(max-width:900px){nav.rooms{grid-template-columns:repeat(3,minmax(0,1fr))}nav.rooms a{padding:0 4px;min-height:44px}}
+@media(min-width:901px) and (min-height:560px){nav.rooms{position:sticky;top:0;z-index:6}nav:not(.rooms){top:46px}html{scroll-padding-top:110px}}
 </style>
 </head>
 <body>
-<nav class="rooms" aria-label="Rooms of the Palace"><a href="../" title="Welcome page" style="--c:#0b2146;--t:#fff">Front Door</a><a href="../grand-hall/" title="Ahead of its time?" style="--c:#0f5a4c;--t:#fff">Grand Hall</a><a href="../gold-room/" title="The song list on trial" style="--c:#f4bd2b;--t:#2c0a1e">Gold Room</a><a href="../library/" title="Whose book is it?" style="--c:#9c4a12;--t:#fff">Library</a><a href="../throne-room/" title="Struck from the record" style="--c:#a81522;--t:#fff" aria-current="page">Throne Room</a><a href="../upstairs-room/" title="The Queen’s riddle" style="--c:#4b1232;--t:#fff">Upstairs Room</a></nav>
+<nav class="rooms" aria-label="Rooms of the Palace"><a href="../" title="Welcome page" style="--c:#0b2146;--t:#fff">Front Door</a><a href="../grand-hall/" title="Ahead of its time?" style="--c:#0f5a4c;--t:#fff">Grand Hall</a><a href="../gold-room/" title="The song list on trial" style="--c:#f4bd2b;--t:#2c0a1e">Gold Room</a><a href="../dining-room/" title="A seat in the middle" style="--c:#b5365a;--t:#fff">Dining Room</a><a href="../library/" title="Whose book is it?" style="--c:#9c4a12;--t:#fff">Library</a><a href="../blue-room/" title="The paper no one would sign" style="--c:#1c5fa8;--t:#fff">Blue Room</a><a href="../throne-room/" title="Struck from the record" style="--c:#a81522;--t:#fff" aria-current="page">Throne Room</a><a href="../imprisonment-room/" title="The Queen’s riddle" style="--c:#4b1232;--t:#fff">Imprisonment Room</a><a href="../teachers/" title="Timings, answers and discussion notes" style="--c:#3b3f4a;--t:#fff">For Teachers</a></nav>
 <header class="red">
  <div class="top">
   <h1>Struck from the record</h1>
@@ -114,8 +114,8 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <h2>How a throne room became a courtroom</h2>
  <ol class="time">
   <li><b>1887</b>An armed group forces Kalākaua to sign a constitution that takes away most of his power.</li>
-  <li><b>1893</b>Liliʻuokalani is now queen. A small group of businessmen, mostly American and European, overthrows her while U.S. troops stand nearby.</li>
-  <li><b>January 1895</b>Hawaiians loyal to the Queen take up arms to win back the kingdom. They lose within days. She is arrested and locked in a room upstairs.</li>
+  <li><b>1893</b>Liliʻuokalani is now queen. Thirteen men calling themselves the Committee of Safety overthrow her with U.S. troops ashore. Six are subjects of the kingdom, five are American citizens, one is British and one is German. None is Native Hawaiian. The <a href="../blue-room/">Blue Room</a> tells that story.</li>
+  <li><b>January 1895</b>Hawaiians loyal to the Queen take up arms to win back the kingdom. They lose within days. She is arrested on January 16 and locked in a room upstairs. On January 24 she signs a paper giving up the throne. She was told that six people would be shot for treason if she refused, and she later wrote that a paper signed that way “should have no weight.”</li>
   <li><b>February 1895</b>The new government, the Republic of Hawaii, tries her before a military court in the room where she once received guests as queen.</li>
  </ol>
 </div></section>
@@ -153,16 +153,17 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <h2>So how can you still read them?</h2>
  <p>The Queen published her life story in 1898, three years after the trial. She printed her statement in it, and then she printed the list of lines the court had erased.</p>
  <div class="note"><h3>On paper</h3><p style="font:400 clamp(22px,3vw,30px)/1.4 OS,Georgia,serif">What was the court trying to protect by striking those lines? Did it work?</p><p>Use one struck line and one Hawaiian word from this room.</p></div>
- <p><a class="go btn" href="../upstairs-room/">Next room, upstairs: The Queen's riddle</a></p>
+ <p><a class="go btn" href="../imprisonment-room/">Next room, upstairs: The Queen's riddle</a></p>
 </div></section>
 
 <section class="band"><div class="in">
  <details><summary>Sources</summary><ul>
-  <li>Liliuokalani, <a href="https://digital.library.upenn.edu/women/liliuokalani/hawaii/hawaii.html"><i>Hawaii's Story by Hawaii's Queen</i></a> (Boston: Lee and Shepard, 1898). The coronation is in chapter 16. The trial, her full statement and the struck passages are in chapter 45, and the sentence is in chapter 46. Quotations from those chapters were checked against this text.</li>
+  <li>Liliuokalani, <a href="https://digital.library.upenn.edu/women/liliuokalani/hawaii/hawaii.html"><i>Hawaii's Story by Hawaii's Queen</i></a> (Boston: Lee and Shepard, 1898). The coronation is in chapter 16. The trial, her full statement and the struck passages are in chapter 45, and the sentence is in chapter 46. The abdication is in chapter 44. Quotations from those chapters were checked against this text.</li>
   <li>W. D. Alexander: <a href="https://history.state.gov/historicaldocuments/frus1894app2/d284"><i>Foreign Relations of the United States, 1894</i>, Appendix II</a>.</li>
   <li>The coronation: <a href="https://digitalarchives.hawaii.gov/item/ark:70111/1zTw">Hawaiʻi State Archives</a>; <a href="https://imagesofoldhawaii.com/the-crowning/">Images of Old Hawaiʻi</a>, which quotes Stacy Kamehiro, <i>The Arts of Kingship</i>, on the taro leaves. Cost: Ralph Kuykendall, as cited in <a href="https://en.wikipedia.org/wiki/Kal%C4%81kaua">Wikipedia</a>.</li>
   <li>The Throne Room and its royal orders: <a href="https://smarthistory.org/iolani-palace-honolulu-hawaii/">Smarthistory</a>. The narwhal tusk: <a href="https://en.wikipedia.org/wiki/P%C5%ABlo%CA%BBulo%CA%BBu">Wikipedia, “Pūloʻuloʻu.”</a></li>
   <li>The government's evidence: <a href="http://www.donch.com/lulhlatyrs8.htm"><i>History of Later Years of the Hawaiian Monarchy</i></a>, an account friendly to the Republic.</li>
+  <li>The Committee of Safety: James Blount’s report to the U.S. Secretary of State, 1893, <a href="https://libweb.hawaii.edu/digicoll/annexation/blount/br0588.php">page 588</a>.</li>
   <li>The song: Eleanor Nordyke and Martha Noyes, <a href="https://core.ac.uk/download/5014441.pdf">“Kaulana Nā Pua: A Voice for Sovereignty,”</a> <i>Hawaiian Journal of History</i> 27 (1993); <a href="https://imagesofoldhawaii.com/kaulana-na-pua/">Images of Old Hawaiʻi</a>; <a href="https://www.huapala.org/Kau/Kaulana_Na_Pua.html">Huapala</a>.</li>
  </ul></details>
  <details><summary>Notes for reviewers: what we would like checked</summary><ul>
@@ -219,7 +220,7 @@ $('opts').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)retur
  for(const x of $('opts').children){x.disabled=true;if(x.textContent==c.a)x.classList.add('y')}if(ok)done++;else{b.classList.add('n');Q.push(c)}
  if(c.after)play(c.after);$('bar').style.width=done/total*100+'%';
  $('fb').innerHTML=`<button class="go" id="nx">Next</button><span><b>${ok?'Yes.':'Not yet. This one will come back.'}</b> ${c.t||''}</span>`;$('nx').onclick=()=>ask();$('nx').focus({preventScroll:true})};
-$('mute').checked=!!S.mute;$('mute').onchange=e=>{S.mute=e.target.checked;keep();spell();if(Q[0]&&!$('nx'))ask(false)};start();
+$('mute').checked=!!S.mute;$('mute').onchange=e=>{S.mute=e.target.checked;keep();if(Q[0]&&!$('nx'))ask(false)};start();
 
 
 /* song */
@@ -230,7 +231,7 @@ const L=[
 $('lines').innerHTML=L.map((l,i)=>`<div class="ln"><h3>${l[1]}</h3><p>${l[2]}</p><div class="haw" lang="haw">${l[3].map((w,j)=>`<button class="w" data-l="${i}" data-w="${j}" aria-expanded="false"><span>${w[0]}</span></button>`).join('')}</div><div class="row"><button data-s="${l[0]}">Hear it</button></div><div class="pick">${l[4].map((o,j)=>`<button data-p="${i}" data-o="${j}">${o}</button>`).join('')}</div><p id="k${i}" aria-live="polite"></p></div>`).join('');
 $('lines').onclick=e=>{const w=e.target.closest('.w'),p=e.target.closest('[data-p]');
  if(w){const o=w.querySelector('small');if(o)o.remove();else w.insertAdjacentHTML('beforeend',`<small lang="en">${L[w.dataset.l][3][w.dataset.w][1]}</small>`);w.setAttribute('aria-expanded',!o)}
- if(p){const m=L[p.dataset.p][5][p.dataset.o];p.classList.add(m?'y':'n');const both=p.parentNode.querySelectorAll('.y').length==2;$('k'+p.dataset.p).innerHTML=m?`<b>Yes.</b> ${both?'You have found both. One word, <i lang="haw">ea</i>, carries life and self-rule together, and English makes you choose.':m}`:'Tap the words above and try again.'}};
+ if(p){const m=L[p.dataset.p][5][p.dataset.o];p.classList.add(m?'y':'n');$('k'+p.dataset.p).innerHTML=m?`<b>Yes.</b> ${m}`:'Tap the words above and try again.'}};
 
 
 /* trial */
@@ -239,7 +240,7 @@ $('qn').innerHTML=['<q>I received no information from any one in regard to arms 
 const A=[['Did she know about the plan?','k'],['Did this court have the right to try her?','r']];
 $('ask').innerHTML=A.map(a=>`<div><p>${a[0]}</p><span class="row"><button data-k="${a[1]}" data-v="1">Yes</button><button data-k="${a[1]}" data-v="0">No</button></span></div>`).join('');
 const rule=()=>{document.querySelectorAll('#ask button').forEach(b=>{const y=S[b.dataset.k]==b.dataset.v;b.classList.toggle('y',y);b.setAttribute('aria-pressed',y)});
- $('ruling').innerHTML=S.k==null||S.r==null?'Answer both. They are separate questions.':`<b>The court said yes to both.</b> On February 27, she was sentenced to a $5,000 fine and five years of hard labor. The labor was never carried out. She was locked in one room upstairs until September. ${S.r==0?'You disagreed with the court about its right to try her. So did she.':'She disagreed about its right to try her.'} The judges were officers of the government she refused to recognize.`};
+ $('ruling').innerHTML=S.k==null||S.r==null?'Answer both. They are separate questions.':`<b>The court said yes to both.</b> On February 27, she was sentenced to a $5,000 fine and five years of hard labor. The labor was never carried out. She was locked in one room upstairs until September, and was not fully pardoned until October 1896. ${S.r==0?'You disagreed with the court about its right to try her. So did she.':'She disagreed about its right to try her.'} The judges were officers of the government she refused to recognize.`};
 $('ask').onclick=e=>{const b=e.target.closest('button');if(!b)return;S[b.dataset.k]=b.dataset.v;keep();rule()};rule();
 
 /* statement */

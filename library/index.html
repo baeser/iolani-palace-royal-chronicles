@@ -68,15 +68,15 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
 .credit{display:grid;gap:10px}.credit button{text-align:left;font:400 21px/1.35 OS,Georgia,serif;padding:12px 18px}.credit .y{background:var(--sun);color:var(--deep);border-color:var(--sun)}
 .pred{display:grid;border-top:1.5px solid var(--line)}.pred>div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px 40px;padding:22px 0;border-bottom:1.5px solid var(--line);align-items:center}.pred q{font:400 clamp(21px,2.5vw,26px)/1.35 OS,Georgia,serif;quotes:"\201c" "\201d"}.pred p{grid-column:1/-1}.pred p:empty{display:none}.pred .y{background:var(--ink);color:var(--bg);font-weight:700}.pred button{font-size:16px;padding:6px 12px}
 @media(max-width:720px){.tp,.clues,.pred>div{grid-template-columns:minmax(0,1fr)}}
-nav.rooms{position:static;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding:0;background:#1b070d;color:#fff;overflow:visible}
-nav.rooms a{padding:0 8px;min-height:46px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:600;line-height:1.2;text-align:center;text-decoration:none}
+nav.rooms{position:static;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:0;padding:0;background:#1b070d;color:#fff;overflow:visible}
+nav.rooms a{padding:0 6px;min-height:46px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:600;line-height:1.2;text-align:center;text-decoration:none}
 nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);text-decoration:none}nav.rooms a:focus-visible{outline:3px solid #fff;outline-offset:-5px}nav.rooms a[aria-current]:focus-visible{outline-color:var(--t)}
-@media(max-width:700px){nav.rooms{grid-template-columns:repeat(3,minmax(0,1fr))}nav.rooms a{padding:0 4px;min-height:44px}}
-@media(min-width:721px) and (min-height:560px){nav.rooms{position:sticky;top:0;z-index:6}nav:not(.rooms){top:46px}html{scroll-padding-top:110px}}
+@media(max-width:900px){nav.rooms{grid-template-columns:repeat(3,minmax(0,1fr))}nav.rooms a{padding:0 4px;min-height:44px}}
+@media(min-width:901px) and (min-height:560px){nav.rooms{position:sticky;top:0;z-index:6}nav:not(.rooms){top:46px}html{scroll-padding-top:110px}}
 </style>
 </head>
 <body>
-<nav class="rooms" aria-label="Rooms of the Palace"><a href="../" title="Welcome page" style="--c:#0b2146;--t:#fff">Front Door</a><a href="../grand-hall/" title="Ahead of its time?" style="--c:#0f5a4c;--t:#fff">Grand Hall</a><a href="../gold-room/" title="The song list on trial" style="--c:#f4bd2b;--t:#2c0a1e">Gold Room</a><a href="../library/" title="Whose book is it?" style="--c:#9c4a12;--t:#fff" aria-current="page">Library</a><a href="../throne-room/" title="Struck from the record" style="--c:#a81522;--t:#fff">Throne Room</a><a href="../upstairs-room/" title="The Queen’s riddle" style="--c:#4b1232;--t:#fff">Upstairs Room</a></nav>
+<nav class="rooms" aria-label="Rooms of the Palace"><a href="../" title="Welcome page" style="--c:#0b2146;--t:#fff">Front Door</a><a href="../grand-hall/" title="Ahead of its time?" style="--c:#0f5a4c;--t:#fff">Grand Hall</a><a href="../gold-room/" title="The song list on trial" style="--c:#f4bd2b;--t:#2c0a1e">Gold Room</a><a href="../dining-room/" title="A seat in the middle" style="--c:#b5365a;--t:#fff">Dining Room</a><a href="../library/" title="Whose book is it?" style="--c:#9c4a12;--t:#fff" aria-current="page">Library</a><a href="../blue-room/" title="The paper no one would sign" style="--c:#1c5fa8;--t:#fff">Blue Room</a><a href="../throne-room/" title="Struck from the record" style="--c:#a81522;--t:#fff">Throne Room</a><a href="../imprisonment-room/" title="The Queen’s riddle" style="--c:#4b1232;--t:#fff">Imprisonment Room</a><a href="../teachers/" title="Timings, answers and discussion notes" style="--c:#3b3f4a;--t:#fff">For Teachers</a></nav>
 <header class="red">
  <div class="top">
   <h1>Whose book is it?</h1>
@@ -143,7 +143,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <h2>The voice did not stop</h2>
  <p>Daggett wrote that Hawaiian voices would fall silent. A year later, the King put a Hawaiian voice into print, in Hawaiian, with no introduction by a diplomat. You just read part of it.</p>
  <div class="note"><h3>On paper</h3><p style="font:400 clamp(22px,3vw,30px)/1.4 OS,Georgia,serif">Whose book is <i>The Legends and Myths of Hawaii</i>? What does it cost a person to have someone else introduce their story?</p><p>Use one clue about who wrote it and one Hawaiian word from this room.</p></div>
- <p><a class="go btn" href="../throne-room/">Next room: Struck from the record</a></p>
+ <p><a class="go btn" href="../blue-room/">Next room: The paper no one would sign</a></p>
 </div></section>
 
 <section class="band"><div class="in">
@@ -218,8 +218,8 @@ $('cr').onclick=e=>{const b=e.target.closest('button');if(b){S.cr=+b.dataset.i;k
 
 /* prediction */
 const P=[['… the natives are steadily decreasing in numbers','This was true when he wrote it. Diseases brought from outside had killed a terrible share of the Hawaiian people over the century before. But he treated the loss as something that would never stop. In 2020, 680,442 people in the United States said they were Native Hawaiian, alone or with other backgrounds.'],
-['… the Hawaiian Islands … will pass into the political … system of the great American Republic.','The United States annexed Hawaiʻi in 1898, ten years after the book came out. Hawaiʻi became a state in 1959.'],
-['… no human effort can shape it otherwise','In 1897, Hawaiian groups gathered 21,269 signatures against annexation, and the treaty failed in the Senate. Congress then used a different kind of vote that needed fewer supporters. People made this happen, and people nearly stopped it.'],
+['… the Hawaiian Islands … will pass into the political … system of the great American Republic.','The United States annexed Hawaiʻi in 1898, ten years after the book came out. It did so by a joint resolution of Congress, without a treaty. Hawaiʻi became a state in 1959.'],
+['… no human effort can shape it otherwise','In 1897, the Hui Aloha ʻĀina gathered 21,269 signatures against annexation. A second group, the Hui Kālaiʻāina, gathered about 17,000 more asking for the monarchy back. The treaty never won the two-thirds of the Senate that it needed. In 1898 Congress passed a joint resolution instead, which needs only a simple majority. People made this happen, and people nearly stopped it.'],
 ['… their voices will be heard no more for ever.','Speaking Hawaiian did come close to dying out. Then families and teachers opened Hawaiian-language preschools in the 1980s. In a 2024 report, 27,338 people in Hawaiʻi spoke Hawaiian at home. You are about to read some yourself.']];
 const V=['Came true','Did not','Not that simple'];S.pr??={};
 $('pr').innerHTML=P.map((p,i)=>`<div><q>${p[0]}</q><span class="row">${V.map((v,j)=>`<button data-i="${i}" data-v="${j}">${v}</button>`).join('')}</span><p aria-live="polite"></p></div>`).join('');
@@ -243,7 +243,7 @@ $('opts').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)retur
  for(const x of $('opts').children){x.disabled=true;if(x.textContent==c.a)x.classList.add('y')}if(ok)done++;else{b.classList.add('n');Q.push(c)}
  if(c.after)play(c.after);$('bar').style.width=done/total*100+'%';
  $('fb').innerHTML=`<button class="go" id="nx">Next</button><span><b>${ok?'Yes.':'Not yet. This one will come back.'}</b> ${c.t||''}</span>`;$('nx').onclick=()=>ask();$('nx').focus({preventScroll:true})};
-$('mute').checked=!!S.mute;$('mute').onchange=e=>{S.mute=e.target.checked;keep();spell();if(Q[0]&&!$('nx'))ask(false)};start();
+$('mute').checked=!!S.mute;$('mute').onchange=e=>{S.mute=e.target.checked;keep();if(Q[0]&&!$('nx'))ask(false)};start();
 
 
 /* song */
