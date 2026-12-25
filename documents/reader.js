@@ -5,7 +5,7 @@ const load=()=>page??=fetch(home).then(r=>{if(!r.ok)throw r.status;return r.text
 /* tap a word for its meaning */
 document.addEventListener('click',e=>{const g=e.target.closest('.dx .g');if(!g)return;const n=g.nextElementSibling;
  if(n?.classList.contains('gd')){n.remove();g.setAttribute('aria-expanded',false);return}
- const s=document.createElement('span');s.className='gd';s.setAttribute('role','status');g.after(s);s.textContent=g.dataset.d;g.setAttribute('aria-expanded',true)});
+ const s=document.createElement('span');s.className='gd';s.lang='en';s.setAttribute('role','status');g.after(s);s.textContent=g.dataset.d;g.setAttribute('aria-expanded',true)});
 if(local){document.querySelectorAll('.dx .g').forEach(g=>g.setAttribute('aria-expanded',false));return}
 const locked=a=>a.getAttribute('aria-disabled')=='true';
 const make=()=>{box=document.createElement('dialog');box.className='dx-box';box.setAttribute('aria-labelledby','dx-title');
@@ -18,7 +18,7 @@ const show=async(id,href)=>{let d;try{d=(await load()).getElementById(id)}catch{
  if(!box)make();const a=document.importNode(d,true),w=box.lastElementChild;a.removeAttribute('id');
  a.querySelector('h2').id='dx-title';a.querySelectorAll('.g').forEach(g=>g.setAttribute('aria-expanded',false));
  a.querySelectorAll('a[href^="http"]').forEach(l=>{l.target='_blank';l.rel='noopener'});
- a.querySelector('.dx-look').insertAdjacentHTML('afterend','<p class="dx-tip">Tap a dotted word for its meaning. The mark <span class="cut">[…]</span> shows where we left words out.</p>');
+ a.querySelector('.dx-look').insertAdjacentHTML('afterend','<p class="dx-tip">Tap a dotted word for its meaning.'+(a.querySelector('.dx-t .cut')?' The mark <span class="cut">[…]</span> shows where we left words out.':'')+'</p>');
  a.querySelector('.dx-print')?.remove();
  const all=[...document.querySelectorAll('a.doc')],i=all.findIndex(x=>x.dataset.doc==id),nx=i<0?null:all.slice(i+1).find(x=>!locked(x)&&x.dataset.doc!=id);
  const row=document.createElement('div');row.className='dx-next';

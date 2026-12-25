@@ -15,7 +15,7 @@ Short interactive history lessons for grade 9, each set in one room of ʻIolani 
 | Throne Room | `throne-room/` | Struck from the record (1895) |
 | Imprisonment Room | `imprisonment-room/` | The Queen's riddle (1895) |
 | For Teachers | `teachers/` | Plans, times, what to look for |
-| Documents | `documents/` | 18 public domain readings, opened from cards in each room |
+| Documents | `documents/` | 27 public domain readings, nine of them in Hawaiian, opened from cards in each room |
 
 Working draft and an independent teacher project, not an official Palace website. The Hawaiian audio is a computer voice and will be replaced by a fluent speaker. The Queen's song in the Imprisonment Room is text only until then.
 
