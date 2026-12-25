@@ -87,6 +87,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
 @media(max-width:860px){.read,.parts,.acts,.seat{grid-template-columns:minmax(0,1fr)}.faces{grid-template-columns:repeat(2,minmax(0,1fr))}.cmp>div,.first.four>div{grid-template-columns:minmax(0,1fr)}.read article{grid-template-rows:none}}
 @media(max-width:460px){.faces{grid-template-columns:minmax(0,1fr)}}
 </style>
+<link rel="stylesheet" href="../documents/reader.css">
 </head>
 <body>
 <nav class="rooms" aria-label="Rooms of the Palace"><a href="../" title="Welcome page" style="--c:#0b2146;--t:#fff">Front Door</a><a href="../grand-hall/" title="Ahead of its time?" style="--c:#0f5a4c;--t:#fff">Grand Hall</a><a href="../gold-room/" title="The song list on trial" style="--c:#f4bd2b;--t:#2c0a1e">Gold Room</a><a href="../dining-room/" title="A seat in the middle" style="--c:#b5365a;--t:#fff" aria-current="page">Dining Room</a><a href="../library/" title="Whose book is it?" style="--c:#9c4a12;--t:#fff">Library</a><a href="../blue-room/" title="The paper no one would sign" style="--c:#1c5fa8;--t:#fff">Blue Room</a><a href="../throne-room/" title="Struck from the record" style="--c:#a81522;--t:#fff">Throne Room</a><a href="../imprisonment-room/" title="The Queen’s riddle" style="--c:#4b1232;--t:#fff">Imprisonment Room</a><a href="../teachers/" title="Timings, answers and discussion notes" style="--c:#3b3f4a;--t:#fff">For Teachers</a></nav>
@@ -122,6 +123,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <p>France and Britain are both on the wall. Here is some of what they did in Hawaiʻi. Was each one a sign of respect or a threat?</p>
  <div class="first four" id="ev"></div>
  <p id="en" style="font-size:20px"></p>
+ <div class="docs"><p>Read the real words</p><div><a class="doc" href="../documents/#ea" data-doc="ea"><b>“The life of the land will be restored”</b><span>Kamehameha III, February 1843, and Rear Admiral Richard Thomas, July 1843. About 2 minutes.</span></a><a class="doc" href="../documents/#recognition" data-doc="recognition"><b>Two empires sign one page</b><span>Lord Aberdeen for Great Britain and the Count of Saint-Aulaire for France, London, November 28, 1843. About 1 minute.</span></a></div></div>
 </div></section>
 <section class="band soft" id="words"><div class="in">
  <h2>Ten words for a good dinner</h2>
@@ -236,5 +238,6 @@ const claim=()=>{X.forEach((r,i)=>$('r'+i).classList.toggle('on',S.r===i));$('cl
 $('read').onclick=e=>{const b=e.target.closest('button');if(b){S.r=+b.dataset.i;keep();claim()}};claim();
 }
 </script>
+<script src="../documents/reader.js"></script>
 </body>
 </html>

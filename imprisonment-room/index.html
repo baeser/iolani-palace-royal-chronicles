@@ -29,6 +29,7 @@ cite,.src{font-style:normal;font-size:15px;opacity:.85}
 blockquote{margin:0;font:400 clamp(20px,2.6vw,26px)/1.4 OS,Georgia,serif;max-width:46ch}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="../documents/reader.css">
 </head>
 <body>
 <style>
@@ -114,6 +115,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  </ol>
  <p>She was locked in the Palace for almost eight months, until September 6, 1895. She still was not free. She lived under guard on parole at Washington Place, her own home, and could not leave Oʻahu. A full pardon came in October 1896.</p>
  <blockquote>“… this act, obtained under duress, should have no weight.”<br><cite>Liliʻuokalani on the paper she signed, <i>Hawaii's Story by Hawaii's Queen</i>, 1898, chapter 44. “Duress” means being forced by a threat.</cite></blockquote>
+ <div class="docs"><p>Read the real words</p><div><a class="doc" href="../documents/#arrest" data-doc="arrest"><b>The longest night</b><span>Liliʻuokalani, in her 1898 memoir, chapter 43. About 2 minutes.</span></a><a class="doc" href="../documents/#forced-paper" data-doc="forced-paper"><b>Signing the paper</b><span>Liliʻuokalani, in her 1898 memoir, chapter 44. About 2 minutes.</span></a></div></div>
 </div></section>
 
 <style>
@@ -130,6 +132,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
   <blockquote>“Flowers from home I unwrapped myself, so as to be sure to save these bits of news which I sought opportunity at intervals to read.”<br><cite>Liliʻuokalani, <i>Hawaii's Story by Hawaii's Queen</i>, 1898, chapter 46</cite></blockquote>
   <p>The flowers came from her garden at Uluhaimalama, wrapped in old newspaper. For a while, the wrapping was the best part. Then she mentioned something she had read to her companion, Eveline Wilson. Mrs. Wilson told her husband, who checked the Queen's mail. The Queen wrote that it made him “very angry,” and that she became careful about what she said out loud.</p>
  </div>
+ <div class="docs"><p>Read the real words</p><div><a class="doc" href="../documents/#prison-days" data-doc="prison-days"><b>Flowers, newspapers and songs</b><span>Liliʻuokalani, in her 1898 memoir, chapters 46 and 47. About 2 minutes.</span></a></div></div>
 </div></section>
 
 <style>
@@ -274,5 +277,6 @@ $('read').innerHTML=R.map((r,i)=>`<article id="r${i}"><h3>${r[0]}</h3><p><b>${r[
 const claim=()=>{R.forEach((r,i)=>$('r'+i).classList.toggle('on',S.r===i));$('claim').textContent=S.r==null?'Pick the answer you find most convincing. Then defend it on paper.':`On paper: “I think the flower is ${R[S.r][0].replace('The','the')}. My best evidence is … Someone could argue against me by saying … I still think I'm right because …”`};
 $('read').onclick=e=>{const b=e.target.closest('button');if(b){S.r=+b.dataset.i;keep();claim()}};claim();
 }</script>
+<script src="../documents/reader.js"></script>
 </body>
 </html>

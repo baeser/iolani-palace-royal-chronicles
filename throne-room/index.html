@@ -76,6 +76,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
 @media(max-width:900px){nav.rooms{grid-template-columns:repeat(3,minmax(0,1fr))}nav.rooms a{padding:0 4px;min-height:44px}}
 @media(min-width:901px) and (min-height:560px){nav.rooms{position:sticky;top:0;z-index:6}nav:not(.rooms){top:46px}html{scroll-padding-top:110px}}
 </style>
+<link rel="stylesheet" href="../documents/reader.css">
 </head>
 <body>
 <nav class="rooms" aria-label="Rooms of the Palace"><a href="../" title="Welcome page" style="--c:#0b2146;--t:#fff">Front Door</a><a href="../grand-hall/" title="Ahead of its time?" style="--c:#0f5a4c;--t:#fff">Grand Hall</a><a href="../gold-room/" title="The song list on trial" style="--c:#f4bd2b;--t:#2c0a1e">Gold Room</a><a href="../dining-room/" title="A seat in the middle" style="--c:#b5365a;--t:#fff">Dining Room</a><a href="../library/" title="Whose book is it?" style="--c:#9c4a12;--t:#fff">Library</a><a href="../blue-room/" title="The paper no one would sign" style="--c:#1c5fa8;--t:#fff">Blue Room</a><a href="../throne-room/" title="Struck from the record" style="--c:#a81522;--t:#fff" aria-current="page">Throne Room</a><a href="../imprisonment-room/" title="The Queen’s riddle" style="--c:#4b1232;--t:#fff">Imprisonment Room</a><a href="../teachers/" title="Timings, answers and discussion notes" style="--c:#3b3f4a;--t:#fff">For Teachers</a></nav>
@@ -108,6 +109,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
   <blockquote>“He was also tired of being reminded that he was not a king by birth, but only by election.”<br><cite>W. D. Alexander, historian, in a statement to a U.S. investigator, 1893</cite></blockquote>
  </div>
  <div class="note"><h3>Same party, two stories</h3><p>The legislature set aside $10,000 for the coronation. The final cost was more than $50,000. Read both explanations. Could they both be true? What might each writer want you to think about the kingdom?</p></div>
+ <div class="docs"><p>Read the real words</p><div><a class="doc" href="../documents/#coronation" data-doc="coronation"><b>Why the coronation was worth it</b><span>Liliʻuokalani, in her 1898 memoir, chapter 16. About 2 minutes.</span></a></div></div>
 </div></section>
 
 <section class="band red" id="turn"><div class="in">
@@ -147,6 +149,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <ol class="stmt" id="st"></ol>
  <div class="row"><button class="go" id="cmp" disabled>Compare with the court</button><span id="cn" aria-live="polite"></span></div>
  <div id="after" aria-live="polite" class="lab" style="grid-template-columns:minmax(0,1fr)"></div>
+ <div class="docs"><p>Read the real words</p><div><a class="doc" href="../documents/#statement" data-doc="statement" data-wait="#after" data-hint="Choose your five lines and compare with the court first. Then you can read all of it."><b>Her whole statement, with the struck lines</b><span>Liliʻuokalani, given to the military court in this room, February 1895. About 7 minutes.</span></a></div></div>
 </div></section>
 
 <section class="band red" id="exit"><div class="in">
@@ -253,5 +256,6 @@ const st=()=>{const n=S.st.length;document.querySelectorAll('#st button').forEac
 $('st').onclick=e=>{const b=e.target.closest('button');if(!b||S.done)return;const i=+b.dataset.i;if(S.st.includes(i))S.st=S.st.filter(x=>x!=i);else if(S.st.length<5)S.st.push(i);else{$('cn').textContent='You have already chosen five. Tap one to put it back first.';return}keep();st()};
 $('cmp').onclick=()=>{if(S.done){S.done=0;S.st=[]}else S.done=1;keep();st()};st();
 }</script>
+<script src="../documents/reader.js"></script>
 </body>
 </html>

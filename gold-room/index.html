@@ -30,6 +30,7 @@ blockquote{margin:0;font:400 clamp(20px,2.6vw,26px)/1.4 OS,Georgia,serif;max-wid
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="../documents/reader.css">
 </head>
 <body>
 <style>
@@ -107,6 +108,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <p>Hawaiʻi knew them as <i lang="haw">Nā Lani ʻEhā</i>, the Royal Four. Three of them ran rival singing clubs and tried to outdo each other. Match each clue to a sibling.</p>
  <div class="who" id="who"></div>
  <blockquote>“… these songs, in which our musical circles then excelled, are to be heard amongst our people to the present day.”<br><cite>Liliʻuokalani, <i>Hawaii's Story by Hawaii's Queen</i>, 1898, chapter 8</cite></blockquote>
+ <div class="docs"><p>Read the real words</p><div><a class="doc" href="../documents/#music-clubs" data-doc="music-clubs"><b>Three royal singing clubs</b><span>Liliʻuokalani, in her 1898 memoir, chapter 8. About 2 minutes.</span></a></div></div>
 </div></section>
 
 <style>
@@ -127,6 +129,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <h3>You are the judge. Read the evidence.</h3>
  <div class="ev" id="ev"></div>
  <div class="verdict"><p><b>Is Robert Grieve guilty of printing an obscene paper?</b></p><div class="row" id="vb"><button class="go" data-v="1">Guilty</button><button class="go" data-v="0">Not guilty</button></div><div id="rule" aria-live="polite"></div></div>
+ <div class="docs"><p>Read the real words</p><div><a class="doc" href="../documents/#hula-case" data-doc="hula-case" data-wait="#rule" data-hint="Give your verdict first. Then you can read what the judge wrote."><b>The King v. Grieve: the judge’s decision</b><span>Justice Lawrence McCully, Supreme Court of the Hawaiian Islands, April 4, 1883. About 2 minutes.</span></a></div></div>
 </div></section>
 
 <style>
@@ -283,5 +286,6 @@ $('read').innerHTML=R.map((r,i)=>`<article id="r${i}"><h3>${r[0]}</h3><p><b>For:
 const claim=()=>{R.forEach((r,i)=>$('r'+i).classList.toggle('on',S.r===i));$('claim').textContent=S.r==null?'Pick the explanation with the best support. Then defend it on paper.':`On paper: “The King put music and hula at the center ${R[S.r][0][0].toLowerCase()+R[S.r][0].slice(1)}. My best evidence is … The biggest problem with my answer is … I still think it holds up because …”`};
 $('read').onclick=e=>{const b=e.target.closest('button');if(b){S.r=+b.dataset.i;keep();claim()}};claim();
 }</script>
+<script src="../documents/reader.js"></script>
 </body>
 </html>
