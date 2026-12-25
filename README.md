@@ -1,4 +1,4 @@
-# Four rooms of ʻIolani Palace
+# Five rooms of ʻIolani Palace
 
 Short interactive history lessons for grade 9, each set in one room of ʻIolani Palace in Honolulu.
 
@@ -7,6 +7,7 @@ Short interactive history lessons for grade 9, each set in one room of ʻIolani 
 | Front Door | `/` | Welcome page with a way into every room |
 | Grand Hall | `grand-hall/` | Ahead of its time? (1840) |
 | Gold Room | `gold-room/` | The song list on trial (1883) |
+| Library | `library/` | Whose book is it? (1888) |
 | Throne Room | `throne-room/` | Struck from the record (1895) |
 | Upstairs Room | `upstairs-room/` | The Queen's riddle (1895) |
 
