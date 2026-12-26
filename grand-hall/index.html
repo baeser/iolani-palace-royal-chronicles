@@ -66,6 +66,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
 @media(min-width:901px) and (min-height:560px){nav.rooms{position:sticky;top:0;z-index:6}nav:not(.rooms){top:46px}html{scroll-padding-top:110px}}
 </style>
 <link rel="stylesheet" href="../documents/reader.css">
+<link rel="stylesheet" href="../pictures/pics.css">
 </head>
 <body>
 <nav class="rooms" aria-label="Rooms of the Palace"><a href="../" title="Welcome page" style="--c:#0b2146;--t:#fff">Front Door</a><a href="../grand-hall/" title="Ahead of its time?" style="--c:#0f5a4c;--t:#fff" aria-current="page">Grand Hall</a><a href="../gold-room/" title="The song list on trial" style="--c:#f4bd2b;--t:#2c0a1e">Gold Room</a><a href="../dining-room/" title="A seat in the middle" style="--c:#b5365a;--t:#fff">Dining Room</a><a href="../library/" title="Whose book is it?" style="--c:#9c4a12;--t:#fff">Library</a><a href="../blue-room/" title="The paper no one would sign" style="--c:#1c5fa8;--t:#fff">Blue Room</a><a href="../throne-room/" title="Struck from the record" style="--c:#a81522;--t:#fff">Throne Room</a><a href="../imprisonment-room/" title="The Queen’s riddle" style="--c:#4b1232;--t:#fff">Imprisonment Room</a><a href="../teachers/" title="Timings, answers and discussion notes" style="--c:#3b3f4a;--t:#fff">For Teachers</a></nav>
@@ -97,7 +98,15 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  </svg></div>
  <div class="band look"><div class="in"><div class="tabs" id="tabs"></div><div id="say" aria-live="polite"></div><p style="font-size:16px">The real Grand Hall holds ten royal portraits. Six of these nine hang there. A royal portrait is meant to persuade. What does each one want a visitor to believe?</p></div></div>
 </header>
-<nav aria-label="Parts of this lesson"><a href="#read">Learn to read</a><a href="#count">The numbers</a><a href="#words">The words</a><a href="#three">Three sentences</a><a href="#names">Fifteen names</a><a href="#first">Which came first?</a><a href="#weigh">Your verdict</a></nav>
+<nav aria-label="Parts of this lesson"><a href="#real">The real hall</a><a href="#read">Learn to read</a><a href="#count">The numbers</a><a href="#words">The words</a><a href="#three">Three sentences</a><a href="#names">Fifteen names</a><a href="#first">Which came first?</a><a href="#weigh">Your verdict</a></nav>
+
+<section class="band" id="real"><div class="in">
+ <h2>Look around the real hall</h2>
+ <p>The picture at the top is a drawing. These are photographs. Tap one to see it larger.</p>
+ <div data-pics="grand-hall grand-hall-old"></div>
+ <div class="tall" data-pics="urn urn-plaque glass-doors lamp-figure"></div>
+ <p><b>Read the date on the plaque.</b> February 12, 1883 was the day Kalākaua was crowned. The urns came from Chinese residents of Honolulu. What might they have wanted the King to know about them?</p>
+</div></section>
 
 <section class="band soft" id="read"><div class="in">
  <h2>Learn to read in five minutes</h2>
@@ -148,6 +157,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
   <blockquote>“The King shall not act without the knowledge of the Premier, nor shall the Premier act without the knowledge of the King …”<br><cite>Constitution of 1840, on the Kuhina Nui, or Premier</cite></blockquote>
   <p>The <i lang="haw">Kuhina Nui</i> was the second most powerful person in the kingdom. Six people held the job between 1819 and 1864, and four of them were women. The constitution even says government property goes to “him (or her).” Princess Victoria Kamāmalu took the office at 16. When her brother the king died in 1863, she led the country until she proclaimed the next king that same day.</p>
  </div>
+ <div class="tall small" data-pics="kaahumanu kamamalu"></div>
  <div class="docs"><p>Read the real words</p><div><a class="doc" href="../documents/#government" data-doc="government"><b>Who runs the kingdom?</b><span>Kamehameha III and his council, October 8, 1840. About 3 minutes.</span></a></div></div>
 </div></section>
 
@@ -168,6 +178,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
 
 <section class="band"><div class="in">
  <details><summary>Sources</summary><ul>
+  <li>Photographs of the real objects: each one has its credit beside it, and all of them are listed on the <a href="../pictures/">pictures page</a>. Most are from Wikimedia Commons, where volunteers and archives share pictures anyone may use.</li>
   <li><a href="https://en.wikisource.org/wiki/1840_Constitution_of_the_Kingdom_of_Hawaii">Constitution of 1840</a>, with the 1839 Declaration of Rights, in the English translation printed at Lahainaluna in 1842. All quotations from it, and the list of fifteen names, were checked against this text. Hawaiian spelling marks were added to the names.</li>
   <li><a href="https://en.wikisource.org/wiki/1852_Constitution_of_the_Kingdom_of_Hawaii">Constitution of 1852</a>, on slavery.</li>
   <li>The Kuhina Nui: <a href="https://ags.hawaii.gov/?p=759">Hawaiʻi State Archives</a>, with <a href="https://ags.hawaii.gov/?p=773">its page on Kekāuluohi</a>; <a href="https://imagesofoldhawaii.com/queen-for-a-day/">Images of Old Hawaiʻi</a> on Victoria Kamāmalu.</li>
@@ -182,6 +193,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
   <li>Kamehameha II: <a href="https://www.nps.gov/puhe/learn/historyculture/kamehameha2.htm">National Park Service</a>; the hospital: <a href="https://kakaakomp.ksbe.edu/archives/founders/kamehameha-alii">Kamehameha Schools</a>; Kaʻahumanu: <a href="https://www.nps.gov/articles/000/queen-ka-ahumanu.htm">National Park Service</a>. Kalākaua's election: Liliuokalani, <a href="https://digital.library.upenn.edu/women/liliuokalani/hawaii/hawaii-2.html"><i>Hawaii's Story by Hawaii's Queen</i></a>, chapter 7. The hall: <a href="https://www.iolanipalace.org/?p=1641">The Friends of ʻIolani Palace</a>.</li>
  </ul></details>
  <details><summary>Notes for reviewers: what we would like checked</summary><ul>
+  <li>Who are the figures on the lamps and the glass doors meant to be, and where were they made?</li>
   <li>Every ʻokina, kahakō and word meaning, plus all pronunciation. The voice is synthetic.</li>
   <li>The literacy numbers. We show the 91% and 75% estimates side by side. Is there a better way to present them?</li>
   <li>Women in the House of Nobles. Some sources count four women in 1840. We count five on the list because we include Kekāuluohi, who was also Kuhina Nui.</li>
@@ -194,6 +206,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  </ul></details>
 </div></section>
 
+<script src="../pictures/pics.js"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='grand-hall-1';let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
 const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};

@@ -15,6 +15,7 @@ Short interactive history lessons for grade 9, each set in one room of ʻIolani 
 | Throne Room | `throne-room/` | Struck from the record (1895) |
 | Imprisonment Room | `imprisonment-room/` | The Queen's riddle (1895) |
 | For Teachers | `teachers/` | Plans, times, what to look for |
+| Pictures | `pictures/` | Every photograph of the real rooms and objects, with credits |
 | Documents | `documents/` | 27 public domain readings, nine of them in Hawaiian, opened from cards in each room |
 
 Working draft and an independent teacher project, not an official Palace website. The Hawaiian audio is a computer voice and will be replaced by a fluent speaker. The Queen's song in the Imprisonment Room is text only until then.
@@ -22,6 +23,8 @@ Working draft and an independent teacher project, not an official Palace website
 No build step: each folder's `index.html`, `audio/`, `fonts/` and (Grand Hall and Blue Room) `img/` are the whole page. No logins. Progress saves only in the student's own browser.
 
 The document readers have one home, `documents/`. `documents/index.html` holds every text, word meaning and plain version. `reader.js` opens an article from that page in a pop-up when a student taps a card (`<a class="doc" data-doc="id">`) in a room. To fix a reading, edit it there once.
+
+The photographs of real objects also have one home, `pictures/`. `pictures/pics.js` holds every caption, description, maker, license and source. `<div data-pics="lamps table"></div>` shows a row of them, and each room’s `PX` list says which ones open with each pin. To fix a caption or credit, edit it there once. Pictures marked CC BY or CC BY-SA must keep their credit lines, and our cropped versions of CC BY-SA pictures are shared under the same license.
 
 Sources are listed at the bottom of each page. Portraits in the Grand Hall, Blue Room and Dining Room are public domain, from Wikimedia Commons. The photo of the whole quilt in the Imprisonment Room is from Wikimedia Commons, which lists it as public domain; it appears to be ʻIolani Palace’s own photograph, so please confirm with the Palace. Quilt close-ups are by Jeff Kern and Jason Raia (CC BY 2.0). Fonts: Old Standard TT and Source Sans 3 (SIL Open Font License).
 

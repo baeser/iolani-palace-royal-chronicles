@@ -30,6 +30,7 @@ blockquote{margin:0;font:400 clamp(20px,2.6vw,26px)/1.4 OS,Georgia,serif;max-wid
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <link rel="stylesheet" href="../documents/reader.css">
+<link rel="stylesheet" href="../pictures/pics.css">
 </head>
 <body>
 <style>
@@ -113,6 +114,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
   <li><b>January 1895</b>Hawaiians loyal to the Queen try to win back the kingdom and fail. On January 16 the new government arrests her. On January 24 she signs a paper giving up the throne. Her lawyer had told her that six people would be shot for treason if she refused.</li>
   <li><b>February 1895</b>A military court sentences her to a $5,000 fine and five years of hard labor. The hard labor is never carried out, but she stays locked in one upstairs room.</li>
  </ol>
+ <div class="small" data-pics="arrest guards"></div>
  <p>She was locked in the Palace for almost eight months, until September 6, 1895. She still was not free. She lived under guard on parole at Washington Place, her own home, and could not leave Oʻahu. A full pardon came in October 1896.</p>
  <blockquote>“… this act, obtained under duress, should have no weight.”<br><cite>Liliʻuokalani on the paper she signed, <i>Hawaii's Story by Hawaii's Queen</i>, 1898, chapter 44. “Duress” means being forced by a threat.</cite></blockquote>
  <div class="docs"><p>Read the real words</p><div><a class="doc" href="../documents/#arrest" data-doc="arrest"><b>The longest night</b><span>Liliʻuokalani, in her 1898 memoir, chapter 43. About 2 minutes.</span></a><a class="doc" href="../documents/#forced-paper" data-doc="forced-paper"><b>Signing the paper</b><span>Liliʻuokalani, in her 1898 memoir, chapter 44. About 2 minutes.</span></a></div></div>
@@ -181,6 +183,8 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <h2>So who is the flower?</h2>
  <div class="last"><p class="haw" lang="haw">Nane ʻia mai ana kuʻu aloha</p><p>In the last verse she turns the song into a riddle. You know <i lang="haw">nane</i>, <i lang="haw">kuʻu</i> and <i lang="haw">aloha</i>. The Queen's English: “Now name to me the one I love.”</p>
  <p>One clue is in the dictionary. <i lang="haw">Pua</i> means flower, and it also means a child or descendant. Here are three answers people have given.</p></div>
+ <div class="tall small" data-pics="wilson song-cover"></div>
+ <p>Look at the last lines on the cover. Who published the song?</p>
  <div class="read" id="read"></div>
  <p class="claim" id="claim"></p>
  <p>Hawaiian poetry often carries <i lang="haw">kaona</i>, a hidden layer of meaning. Puakea Nogelmeier, a scholar of Hawaiian language, says we can only guess at this one, because only the composer fully knew it. Your job is to make the best-supported guess.</p>
@@ -221,6 +225,7 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
   <div class="note"><h3>On paper</h3><p class="exit">The government locked up the Queen. Did it silence her?</p><p>Use one detail from the room and one Hawaiian word from the song as evidence.</p></div>
  </div>
  <details><summary>Sources</summary><ul>
+  <li>Photographs of the real objects: each one has its credit beside it, and all of them are listed on the <a href="../pictures/">pictures page</a>. Most are from Wikimedia Commons, where volunteers and archives share pictures anyone may use.</li>
   <li>Liliuokalani, <a href="https://digital.library.upenn.edu/women/liliuokalani/hawaii/hawaii-5.html"><i>Hawaii's Story by Hawaii's Queen</i></a> (Boston: Lee and Shepard, 1898), chapters 38 and 43 to 47. All quotations from the Queen's memoir were checked against this text.</li>
   <li>Song text and the Queen's translation: <a href="https://www.huapala.org/Pa/Paoakalani.html">Huapala</a>. Date from liner notes citing <i>The Queen's Songbook</i>: <a href="https://www.dancingcat.com/liner-notes-heeia">Dancing Cat Records</a>.</li>
   <li>Dedication and Puakea Nogelmeier's reading: <a href="https://hihumanities.org/wp-content/uploads/2019/09/Mele-Lahui-Program.pdf">Hawaiʻi Council for the Humanities, Mele Lāhui program</a>.</li>
@@ -232,6 +237,7 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
   <li>The song as a message to her people: <a href="https://kaahelehawaii.com/2021/04">Kaʻahele Hawaiʻi</a>.</li>
  </ul></details>
  <details><summary>Notes for reviewers: what we would like checked</summary><ul>
+  <li>Pictures we could not find: Eveline Wilson, the garden at Uluhaimalama, and the room as it looked in 1895. Does the Palace have any that students could see?</li>
   <li>Every ʻokina, kahakō and word meaning, plus the pronunciation of the ten single words. That voice is synthetic and its ʻokina was added by hand. The song itself has no audio. Who should record it?</li>
   <li>Who carried the flowers. Many accounts say “young Johnny Wilson.” He was 23, and in the chapter where the Queen describes the flowers she does not name a carrier.</li>
   <li>Eveline Wilson. Later accounts call her a loyal companion. The Queen's memoir says she passed information to her husband. Is our wording fair to her?</li>
@@ -243,6 +249,7 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
  </ul></details>
 </div></section>
 
+<script src="../pictures/pics.js"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='queens-riddle-1';let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
 const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
@@ -258,7 +265,9 @@ const spots=[
  ['The quilt',1130,380,'“Imprisoned at Iolani Palace”','<cite>Words stitched in the center of the quilt</cite>','The Queen and her companions began this quilt here. It is on display in the room today. You can explore <a href="#quilt">the real one</a> farther down.']];
 $('pins').innerHTML=spots.map((s,i)=>`<g class="pin" data-i="${i}"><circle cx="${s[1]}" cy="${s[2]}" r="40" style="fill:transparent;stroke:none"/><circle cx="${s[1]}" cy="${s[2]}" r="15"/></g>`).join('');
 $('tabs').innerHTML=spots.map((s,i)=>`<button id="t${i}" data-i="${i}">${s[0]}</button>`).join('');
-const look=i=>{const s=spots[i];$('say').innerHTML=`<blockquote>${s[3]}<br>${s[4]}</blockquote><p>${s[5]}</p>`;document.querySelectorAll('.pin').forEach((p,j)=>p.classList.toggle('on',j==i));document.querySelectorAll('#tabs button').forEach((p,j)=>p.setAttribute('aria-pressed',j==i))};
+/* pictures for each pin, by name, from ../pictures/pics.js */
+const PX=['', 'guards', '', 'song-cover', 'prison-room', 'quilt'];
+const look=i=>{const s=spots[i];$('say').classList.toggle('hasp',!!PX[i]);$('say').innerHTML=(PX[i]&&pics(PX[i]))+`<blockquote>${s[3]}<br>${s[4]}</blockquote><p>${s[5]}</p>`;document.querySelectorAll('.pin').forEach((p,j)=>p.classList.toggle('on',j==i));document.querySelectorAll('#tabs button').forEach((p,j)=>p.setAttribute('aria-pressed',j==i))};
 for(const x of['pins','tabs'])$(x).onclick=e=>{const g=e.target.closest('[data-i]');if(g)look(+g.dataset.i)};look(1);
 
 const box=[['A newspaper with a story about the government',0,'Mr. Wilson read every paper first and took away anything about the government.'],['A basket of fruit from a friend',1,'Fruit and flowers arrived almost every day.'],['Blank paper and a lead pencil',1,'Not denied to her. She used them to write music.'],['Flowers wrapped in an old newspaper',1,'It got through. Some guards, she wrote, were “not over-critical.”']];

@@ -88,6 +88,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
 @media(max-width:460px){.faces{grid-template-columns:minmax(0,1fr)}}
 </style>
 <link rel="stylesheet" href="../documents/reader.css">
+<link rel="stylesheet" href="../pictures/pics.css">
 </head>
 <body>
 <nav class="rooms" aria-label="Rooms of the Palace"><a href="../" title="Welcome page" style="--c:#0b2146;--t:#fff">Front Door</a><a href="../grand-hall/" title="Ahead of its time?" style="--c:#0f5a4c;--t:#fff">Grand Hall</a><a href="../gold-room/" title="The song list on trial" style="--c:#f4bd2b;--t:#2c0a1e">Gold Room</a><a href="../dining-room/" title="A seat in the middle" style="--c:#b5365a;--t:#fff">Dining Room</a><a href="../library/" title="Whose book is it?" style="--c:#9c4a12;--t:#fff">Library</a><a href="../blue-room/" title="The paper no one would sign" style="--c:#1c5fa8;--t:#fff" aria-current="page">Blue Room</a><a href="../throne-room/" title="Struck from the record" style="--c:#a81522;--t:#fff">Throne Room</a><a href="../imprisonment-room/" title="The Queen’s riddle" style="--c:#4b1232;--t:#fff">Imprisonment Room</a><a href="../teachers/" title="Timings, answers and discussion notes" style="--c:#3b3f4a;--t:#fff">For Teachers</a></nav>
@@ -106,6 +107,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <h2>How did a bullet get into the sofa?</h2>
  <p>The trouble in this room began before Liliʻuokalani was queen. In 1887 an armed group forced King Kalākaua to sign a new constitution that took away most of his power. Two years later, on July 30, 1889, Robert Wilcox led somewhere between 80 and 150 men onto the palace grounds before dawn to bring the old constitution back. The King was not home. Men called the Honolulu Rifles fired on them from buildings nearby. Wilcox surrendered that evening. Seven or eight people were dead.</p>
  <p>Here are five statements about the bullet. How sure can you be of each one?</p>
+ <div class="small" data-pics="wilcox minie"></div>
  <div class="first four" id="bl"></div>
 </div></section>
 
@@ -159,6 +161,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
   <li><b>January 16, 5 p.m.</b>U.S. Minister John Stevens has sailors and Marines land from the USS <i>Boston</i>.</li>
   <li><b>January 17</b>The Committee declares the monarchy over and sets up a government of its own. The Queen yields under protest.</li>
  </ol>
+ <div data-pics="boston cabinet sandbags"></div>
  <blockquote>“… to avoid any collision of armed forces, and perhaps the loss of life …”<br><cite>Queen Liliʻuokalani’s protest, January 17, 1893</cite></blockquote>
  <p>Read who she gave way to. She did not surrender to the Committee. She yielded to the United States, until its government could look at the facts and put her back.</p>
  <p>Who were the thirteen? Six were subjects of the kingdom, five were American citizens, one was British and one was German. The six were born abroad or had foreign parents. None of the thirteen was Native Hawaiian.</p>
@@ -175,6 +178,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
 
 <section class="band"><div class="in">
  <details><summary>Sources</summary><ul>
+  <li>Photographs of the real objects: each one has its credit beside it, and all of them are listed on the <a href="../pictures/">pictures page</a>. Most are from Wikimedia Commons, where volunteers and archives share pictures anyone may use.</li>
   <li>The Queen’s account of January 14 to 17: <a href="https://history.state.gov/historicaldocuments/frus1894app2/d316">her statement to James Blount, 1893</a>, in <i>Foreign Relations of the United States, 1894</i>, Appendix II. The petitions: <i>Hawaii’s Story by Hawaii’s Queen</i>, 1898, chapter 38.</li>
   <li>The bullet: Bob Sigall, <a href="https://www.staradvertiser.com/2025/06/20/hawaii-news/rearview-mirror/rearview-mirror-baseball-players-helped-thwart-1889-wilcox-insurrection/">“Rearview Mirror,” <i>Honolulu Star-Advertiser</i>, June 20, 2025</a>, which is also our source for the events of July 30, 1889.</li>
   <li>The two constitutions: <a href="https://history.state.gov/historicaldocuments/frus1894app2/d92">1887</a>; <a href="https://history.state.gov/historicaldocuments/frus1894app2/d349">the Queen’s draft, 1893</a>. Judges’ terms in 1887: <a href="https://en.wikipedia.org/wiki/Proposed_1893_Constitution_of_the_Hawaiian_Kingdom">Wikipedia</a>.</li>
@@ -184,6 +188,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
   <li>The room: <a href="https://www.iolanipalace.org/sacred-palace/the-palace/blue-room/">The Friends of ʻIolani Palace</a>. Portraits of the Queen and Kalākaua by William Cogswell: public domain, from Wikimedia Commons.</li>
  </ul></details>
  <details><summary>Notes for reviewers: what we would like checked</summary><ul>
+  <li>Does the Palace or the State Archives have a picture of the Queen’s draft constitution, or of the bullet, that students could see here?</li>
   <li>The bullet. Is the chaise longue on display the same one, and is the bullet still kept at the Palace? Where did the chaise stand in 1889?</li>
   <li><i lang="haw">Ma kēia mau lā</i>. The 1893 source prints it as “ma keia man la,” with no marks and one letter misprinted. We added modern marks. Is “in these days” a fair reading?</li>
   <li>We have not seen the Hawaiian text of the speech printed in <i>Ka Leo o ka Lāhui</i>. We use Kuykendall’s English. Can someone share the original?</li>
@@ -193,6 +198,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  </ul></details>
 </div></section>
 
+<script src="../pictures/pics.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),KEY='blue-room-1';let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
@@ -201,14 +207,16 @@ let au;const play=f=>{if(S.mute)return;au?.pause();au=new Audio('audio/'+f+'.mp3
 document.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)play(b.dataset.s)});
 const spots=[
  ['The paper',620,482,'“We have not read the constitution.”','<cite>Attorney General Arthur Peterson, as the Queen remembered it in 1893</cite>','On January 14, 1893, Queen Liliʻuokalani waited in this room for her four ministers to come and sign a new constitution with her. She answered that Peterson had been holding it for a whole month.'],
- ['The chaise longue',230,480,'In 1982, a bullet fell out.','<cite>Reported by Bob Krauss, <i>Honolulu Advertiser</i></cite>','A chaise longue is a sofa with a long seat for your legs. Workers were putting new fabric on this one when a bullet dropped out. It had been hidden there for years. You will work out how it got in.'],
+ ['The chaise longue',230,480,'In 1982, a bullet fell out.','<cite>Reported by Bob Krauss, <i>Honolulu Advertiser</i></cite>','A chaise longue is a sofa with a long seat for your legs. Workers were putting new fabric on one from this room when a bullet dropped out. It had been hidden there for years. You will work out how it got in.'],
  ['The Queen',704,296,'“You will have to be brave to day.”','<cite>What the Queen told her marshal, Charles Wilson, that morning</cite>','This portrait by William Cogswell shows her at about the time she became queen, in 1891. Its partner, of her brother Kalākaua, hangs nearby.'],
  ['The piano',905,380,'A rosewood piano','<cite>One of the most prominent pieces in the room</cite>','This was the friendlier of the two reception rooms. The royal family met guests here before leading them in to dinner. Formal ceremonies happened across the hall, in the <a href="../throne-room/">Throne Room</a>.'],
  ['The French king',1150,310,'Louis Philippe, King of the French','<cite>A gift from France to Kamehameha III, 1848</cite>','A king of France lost his throne to a crowd in the streets in 1848, the year his portrait came here. Forty-five years later, a much smaller group would take the throne from the Queen of Hawaiʻi.'],
  ['The doors',384,240,'Sliding doors','<cite>They open into the <a href="../dining-room/">State Dining Room</a></cite>','Across the hall on January 14, diplomats, judges and lawmakers stood waiting in the Throne Room. Outside, a crowd filled the palace grounds. Everybody was waiting for these doors, and for news.']];
 $('pins').innerHTML=spots.map((s,i)=>s[1]?`<g class="pin" data-i="${i}"><circle cx="${s[1]}" cy="${s[2]}" r="38" style="fill:transparent;stroke:none"/><circle cx="${s[1]}" cy="${s[2]}" r="13"/></g>`:'').join('');
 $('tabs').innerHTML=spots.map((s,i)=>`<button data-i="${i}">${s[0]}</button>`).join('');
-const look=i=>{const s=spots[i];$('say').innerHTML=`<blockquote>${s[3]}<br>${s[4]}</blockquote><p>${s[5]}</p>`;document.querySelectorAll('.pin').forEach(p=>p.classList.toggle('on',+p.dataset.i==i));document.querySelectorAll('#tabs button').forEach((p,j)=>p.setAttribute('aria-pressed',j==i))};
+/* pictures for each pin, by name, from ../pictures/pics.js */
+const PX=['constitution-1887', 'chaise blue-room', 'queen-portrait liliuokalani', 'blue-piano blue-room', 'louis-philippe', 'doors'];
+const look=i=>{const s=spots[i];$('say').classList.toggle('hasp',!!PX[i]);$('say').innerHTML=(PX[i]&&pics(PX[i]))+`<blockquote>${s[3]}<br>${s[4]}</blockquote><p>${s[5]}</p>`;document.querySelectorAll('.pin').forEach(p=>p.classList.toggle('on',+p.dataset.i==i));document.querySelectorAll('#tabs button').forEach((p,j)=>p.setAttribute('aria-pressed',j==i))};
 for(const x of['pins','tabs'])$(x).onclick=e=>{const g=e.target.closest('[data-i]');if(g)look(+g.dataset.i)};look(0);
 
 /* the bullet */

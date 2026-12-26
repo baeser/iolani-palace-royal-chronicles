@@ -1,0 +1,24 @@
+/* Pictures students can tap: the large one beside a pin, rows inside a lesson, and the full-screen view */
+.px,.px-row figure{margin:0;display:grid;gap:10px;align-content:start}.px-m{display:grid;gap:10px}
+.px-b{display:block;padding:0;border:0;border-radius:6px;background:#140b08;cursor:zoom-in;overflow:hidden;width:100%;min-height:0}
+.px-b img{display:block;width:100%;height:100%;object-fit:contain}.px .px-b{height:clamp(250px,34vw,430px)}
+.px-b:hover{box-shadow:0 0 0 3px #ffcf4d}
+.px figcaption,.px-row figcaption{font:400 17px/1.4 SS,"Segoe UI",sans-serif;display:grid;gap:2px;max-width:60ch}
+.px small,.px-row small,.px-box small{font-size:14px;line-height:1.4;opacity:.85;display:block}.px small a,.px-row small a,.px-box small a{color:inherit;display:inline-block;padding:4px 0}
+.px-t{display:flex;flex-wrap:wrap;gap:8px}.px-t button{padding:0;border:2px solid transparent;border-radius:6px;width:76px;height:58px;min-height:0;overflow:hidden;background:#140b08;opacity:.75}
+.px-t button:hover,.px-t [aria-pressed=true]{opacity:1}.px-t [aria-pressed=true]{border-color:#ffcf4d;background:#140b08}.px-t img{display:block;width:100%;height:100%;object-fit:cover}
+.look #say#say.hasp{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px 40px;min-height:clamp(330px,42vw,540px);align-items:start;align-content:start}
+.look #say.hasp>.px{grid-row:1/span 9}.look #say.hasp>:not(.px){grid-column:2}
+.px-row{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:22px 20px}
+.px-row .px-b{aspect-ratio:4/3}.px-row.tall .px-b{aspect-ratio:3/4}.px-row.one{grid-template-columns:minmax(0,560px)}.px-row.small{max-width:680px}.px-row.one .px-b{aspect-ratio:auto}
+.px-b.px-c.px-c{border:0;padding:0;border-radius:0;aspect-ratio:4/3;background:#140b08}.px-b.px-c img{object-fit:cover}
+dialog.px-box{padding:0;border:0;border-radius:8px;background:#1c0f0a;color:#fff;width:min(96vw,1240px);height:94vh;height:94dvh;max-width:none;max-height:none;margin:auto;overflow:hidden;color-scheme:dark}
+dialog.px-box[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}dialog.px-box::backdrop{background:#0b0608d9}
+.px-bar{display:flex;justify-content:flex-end;gap:10px;padding:10px}.px-bar button{color:#fff;border-color:#fff;font-weight:700}
+.px-pan{overflow:auto;display:flex;padding:0 10px}.px-pan:focus-visible{outline-offset:-4px}.px-pan img{margin:auto;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;cursor:zoom-in;flex:none}
+.px-pan.on img{max-width:none;max-height:none;width:max(190%,1100px);cursor:grab}
+.px-box p{margin:0;max-width:none;padding:12px 18px 16px;font:400 17px/1.4 SS,"Segoe UI",sans-serif;max-height:32vh;overflow:auto}
+html:has(dialog.px-box[open]){overflow:hidden}
+@media(max-width:900px){.px-row{grid-template-columns:repeat(min(var(--n,2),2),minmax(0,1fr))}}
+@media(max-width:720px){.look #say#say.hasp{grid-template-columns:minmax(0,1fr);min-height:0}.look #say.hasp>:not(.px){grid-column:1}.look #say.hasp>.px{grid-row:auto}.px .px-b{height:clamp(220px,64vw,340px)}}
+@media(max-width:460px){.px-row,.px-row.one{grid-template-columns:minmax(0,1fr)}.px-row.tall .px-b{aspect-ratio:1}}
