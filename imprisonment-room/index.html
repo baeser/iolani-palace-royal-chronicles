@@ -82,7 +82,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
   <path d="M812 60h34q12 170-24 346h-30q30-170 20-346ZM1040 60h-34q-12 170 24 346h30q-30-170-20-346Z" fill="#a8234a"/><path d="M800 52h252v20H800Z" fill="#ffd23f"/>
   <!-- sofa and quilt -->
   <path d="M1040 336q0-26 28-26h132v130h-160Z" fill="#6a1736"/><path d="M1028 378h172v62h-172Z" fill="#8a2348"/><path d="M1040 440v22M1186 440v22" stroke="#2a0a10" stroke-width="10"/>
-  <g stroke="#ffe9a8" stroke-width="2.5" stroke-dasharray="7 4"><path d="M1060 312l46-4 6 44-50 8Z" fill="#1f7078"/><path d="M1106 308l50 2-8 40-36 2Z" fill="#e6b325"/><path d="M1156 310l44 0v46l-52-6Z" fill="#5c3b93"/><path d="M1062 360l50-8 10 50-56 8Z" fill="#c22c4e"/><path d="M1112 352l36-2 14 48-40 4Z" fill="#f3e7ee"/><path d="M1148 350l52 6v44l-38-2Z" fill="#2d5fa8"/><path d="M1066 410l56-8 2 52-54 4Z" fill="#e6b325"/><path d="M1122 402l40-4 6 52-44 4Z" fill="#1f7078"/><path d="M1162 398l38 2v48l-32 2Z" fill="#c22c4e"/></g>
+<clipPath id="qc"><path d="M1056 310l48-5 50 3 46 2v140l-40 2-44-4-50 4Z"/></clipPath><image href="img/quilt-small.jpg" x="1050" y="302" width="158" height="152" preserveAspectRatio="xMidYMid slice" clip-path="url(#qc)"/><path d="M1056 310l48-5 50 3 46 2v140l-40 2-44-4-50 4Z" fill="none" stroke="#2a0a10" stroke-width="3"/>
   <!-- table -->
   <ellipse cx="716" cy="548" rx="150" ry="16" fill="#1e0610" opacity=".5"/>
   <path d="M604 402h224l14 24H590Z" fill="#a04f2c"/><path d="M590 426h252v16H590Z" fill="#5b2015"/><path d="M606 442h18l-6 106h-10ZM808 442h18l-2 106h-10Z" fill="#5b2015"/>
@@ -96,7 +96,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  </svg>
  <div class="band look"><div class="in"><div class="tabs" id="tabs"></div><div id="say" aria-live="polite"></div></div></div>
 </header>
-<nav aria-label="Parts of this lesson"><a href="#how">How she got here</a><a href="#flowers">The flowers</a><a href="#words">The words</a><a href="#song">The song</a><a href="#riddle">The riddle</a><a href="#after">What happened next</a></nav>
+<nav aria-label="Parts of this lesson"><a href="#how">How she got here</a><a href="#flowers">The flowers</a><a href="#words">The words</a><a href="#song">The song</a><a href="#riddle">The riddle</a><a href="#quilt">The quilt</a><a href="#after">What happened next</a></nav>
 
 <style>
 .time{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 20px}
@@ -187,6 +187,27 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
 </div></section>
 
 <style>
+.qx{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px 40px;align-items:start}
+.qleft{display:grid;gap:16px}.qmap{position:relative}.qmap>img{display:block;width:100%;height:auto;border-radius:4px}
+.qmap button{position:absolute;width:44px;height:44px;min-height:44px;margin:-22px 0 0 -22px;padding:0;border-radius:50%;background:var(--yel);color:#2c0a1e;border:3px solid #2c0a1e;font-weight:700;font-size:18px;line-height:1}.qmap button[aria-pressed=true]{background:#fff;border-width:5px}
+.qsay{display:grid;gap:14px;align-content:start}.qsay h3{font-size:28px}.qsay .shot{display:block;padding:0;border:0;border-radius:6px;background:#1c0f0a;width:100%;cursor:zoom-in;min-height:0}.qsay .shot img{display:block;width:100%;height:auto;border-radius:6px}.qsay .ask{font-weight:700}
+.qsay .pick{grid-template-columns:minmax(0,1fr)}.qtools{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.big{padding:0;border:0;border-radius:8px;background:#1c0f0a;color:#fff;width:min(96vw,1240px);height:94vh;height:94dvh;max-width:none;max-height:none;overflow:hidden}.big[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}.big::backdrop{background:#0b0608d9}.big>div:first-child{display:flex;gap:14px;justify-content:space-between;align-items:center;padding:10px 10px 10px 18px}.big p{font-size:16px;line-height:1.35}.big button{flex:none;border-color:#fff}
+.pan{overflow:auto}.pan:focus-visible{outline-offset:-4px}.pan img{display:block;width:max(100%,var(--w,1100px));height:auto;max-width:none}
+@media(max-width:860px){.qx{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band soft" id="quilt"><div class="in">
+ <h2>She left a record in thread, too</h2>
+ <p>This is the real quilt. The Queen and her companions began it in this room and sewed it by hand from scraps of silk, satin and velvet. It is about eight feet across. Tap a number to look closely.</p>
+ <div class="qx">
+  <div class="qleft"><div class="qmap" id="qmap"><img src="img/quilt.jpg" width="1200" height="1169" loading="lazy" alt="A square quilt of nine blocks with dark velvet borders. Six blocks are bright scraps of silk joined by fancy stitches. The middle block has four squares with words about the Queen. One block has a red ribbon with a name across it, and one has two stitched trees."></div>
+  <div class="qtools"><button class="go" id="qbig">Explore the whole quilt, large</button><span class="src">Photo of the whole quilt: ʻIolani Palace.</span></div></div>
+  <div class="qsay" id="qsay" aria-live="polite"></div>
+ </div>
+ <p><b>Think about it:</b> The song hides its meaning in a riddle. Which would be harder for a guard to understand, the song or the quilt?</p>
+</div></section>
+
+<style>
 .two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 56px}.two>div{display:grid;gap:16px;align-content:start}.exit{font:400 clamp(22px,3vw,30px)/1.4 OS,Georgia,serif}
 details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:pointer;font-weight:700;min-height:44px;font-size:19px}details ul{margin:8px 0 0;padding-left:20px;display:grid;gap:8px;font-size:17px;max-width:80ch}
 @media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
@@ -206,14 +227,18 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
   <li>Word meanings: <a href="https://wehe.hilo.hawaii.edu/?q=pua">Wehewehe Wikiwiki</a>, University of Hawaiʻi at Hilo.</li>
   <li>John Wilson in 1895: <a href="https://ags.hawaii.gov/?p=35770">Hawaiʻi State Archives</a>. The band's songs: <a href="https://escholarship.org/content/qt8vb4s2dd/qt8vb4s2dd.pdf"><i>American Indian Culture and Research Journal</i> 37:2 (2013)</a>.</li>
   <li>Eveline Wilson: <a href="https://nupepa-hawaii.com/2020/04/14/charles-burnette-wilson-dies-conclusion-1926/">1926 newspaper account</a>; <a href="https://medium.com/usfwspacificislands/%CA%BB%C5%ABlei-the-hidden-meaning-behind-a-bouquet-of-hawaiian-roses-85486be81d0d">U.S. Fish and Wildlife Service, Pacific Islands</a>.</li>
-  <li>The quilt: <a href="https://www.iolanipalace.org/?p=232594">The Friends of ʻIolani Palace, 2023</a>. The song as a message to her people: <a href="https://kaahelehawaii.com/2021/04">Kaʻahele Hawaiʻi</a>.</li>
+  <li>The quilt: <a href="https://www.iolanipalace.org/?p=232594">The Friends of ʻIolani Palace, 2023</a>. The words in the center, and how the ribbons may have reached her: <a href="https://leilehualanzilotti.com/we-began-this-quilt-there">Leilehua Lanzilotti</a>. John Wilson’s full name: <a href="https://escholarship.org/content/qt8vb4s2dd/qt8vb4s2dd.pdf"><i>American Indian Culture and Research Journal</i> 37:2 (2013)</a>. The other words we read from the photographs ourselves.</li>
+  <li>Pictures of the quilt: the whole quilt is from <a href="https://commons.wikimedia.org/wiki/File:Queen_Liliuokalani_Quilt,_Iolani_Palace.jpg">Wikimedia Commons</a>, which lists it as public domain. The same photograph appears elsewhere with the credit “courtesy of Iolani Palace.” The close-ups are by Jeff Kern and Jason Raia, used under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li>
+  <li>The song as a message to her people: <a href="https://kaahelehawaii.com/2021/04">Kaʻahele Hawaiʻi</a>.</li>
  </ul></details>
  <details><summary>Notes for reviewers: what we would like checked</summary><ul>
   <li>Every ʻokina, kahakō and word meaning, plus the pronunciation of the ten single words. That voice is synthetic and its ʻokina was added by hand. The song itself has no audio. Who should record it?</li>
   <li>Who carried the flowers. Many accounts say “young Johnny Wilson.” He was 23, and in the chapter where the Queen describes the flowers she does not name a carrier.</li>
   <li>Eveline Wilson. Later accounts call her a loyal companion. The Queen's memoir says she passed information to her husband. Is our wording fair to her?</li>
-  <li>The quilt's center block. Published descriptions disagree on whether it says “here” or “there.”</li>
-  <li>The room drawing. It is an illustration built from the Queen's written description, with the curtains and colors imagined.</li>
+  <li>The photograph of the whole quilt appears to be the Palace’s own. May we use it here? In 2023 the Palace made a high-resolution scan. Could students explore that instead?</li>
+  <li>What the quilt says. Some published descriptions have “we began this quilt here.” We read “there” in the photograph. Are the names on the ribbon and the trees right? Whose grandmother stitched the ribbon? When was the quilt finished, and who kept it?</li>
+  <li>Is it right to show the Wilson family names to students in this way?</li>
+  <li>The room drawing. It is an illustration built from the Queen's written description, with the curtains and colors imagined. It shows the whole quilt, although the quilt was not finished until after she left.</li>
   <li>Whether decoding this song in class is appropriate, and how you would want it introduced.</li>
  </ul></details>
 </div></section>
@@ -230,7 +255,7 @@ const spots=[
  ['The bed',444,300,'“That first night of my imprisonment was the longest night I have ever passed in my life; it seemed as though the dawn of day would never come.”',M+'43</cite>','She describes “a large, airy, uncarpeted room with a single bed in one corner.” She had ruled the kingdom from this building.'],
  ['The table',668,384,'“At first I had no instrument, and had to transcribe the notes by voice alone; but I found, notwithstanding disadvantages, great consolation in composing.”',M+'46</cite>','Paper and lead pencils were allowed. Songs could be written here.'],
  ['The window',926,250,'“I was notified that I might be permitted to walk the veranda for my relaxation after the business hours of the day.”',M+'46</cite>','She got outside air only when the offices below had emptied. Visitors today can pick out this room by its whited-over window.'],
- ['The quilt',1130,380,'“Imprisoned at Iolani Palace”','<cite>Words stitched in the center of the quilt</cite>','The Queen and her companions sewed nine panels of silk, satin and velvet, with names, dates and Hawaiian flags. It is on display in the room today.']];
+ ['The quilt',1130,380,'“Imprisoned at Iolani Palace”','<cite>Words stitched in the center of the quilt</cite>','The Queen and her companions began this quilt here. It is on display in the room today. You can explore <a href="#quilt">the real one</a> farther down.']];
 $('pins').innerHTML=spots.map((s,i)=>`<g class="pin" data-i="${i}"><circle cx="${s[1]}" cy="${s[2]}" r="40" style="fill:transparent;stroke:none"/><circle cx="${s[1]}" cy="${s[2]}" r="15"/></g>`).join('');
 $('tabs').innerHTML=spots.map((s,i)=>`<button id="t${i}" data-i="${i}">${s[0]}</button>`).join('');
 const look=i=>{const s=spots[i];$('say').innerHTML=`<blockquote>${s[3]}<br>${s[4]}</blockquote><p>${s[5]}</p>`;document.querySelectorAll('.pin').forEach((p,j)=>p.classList.toggle('on',j==i));document.querySelectorAll('#tabs button').forEach((p,j)=>p.setAttribute('aria-pressed',j==i))};
@@ -277,6 +302,24 @@ const R=[
 $('read').innerHTML=R.map((r,i)=>`<article id="r${i}"><h3>${r[0]}</h3><p><b>${r[1]}</b></p><p><b>For:</b> ${r[2]}</p><p><b>The problem:</b> ${r[3]}</p><button data-i="${i}">This is my answer</button></article>`).join('');
 const claim=()=>{R.forEach((r,i)=>$('r'+i).classList.toggle('on',S.r===i));$('claim').textContent=S.r==null?'Pick the answer you find most convincing. Then defend it on paper.':`On paper: “I think the flower is ${R[S.r][0].replace('The','the')}. My best evidence is … Someone could argue against me by saying … I still think I'm right because …”`};
 $('read').onclick=e=>{const b=e.target.closest('button');if(b){S.r=+b.dataset.i;keep();claim()}};claim();
+const P='Photo: ʻIolani Palace.',K=(u,n,c)=>`Photo: <a href="https://commons.wikimedia.org/wiki/File:Queen_Liliuokalani%27s_Quilt,_Iolani_Palace_(${u}).jpg">${n}</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, ${c}.`;
+const T=[ /* title, left %, top %, pictures [file, description], text, question, answer, credit */
+ ['The story in the middle',50,49.2,[['center','Four squares of silk with stitched words. The two red squares have worn away in patches.']],'One blue square gives the Queen’s name, her birthday, and the day she took the throne. A red square says “Dethroned.” The other red square says “Imprisoned at Iolani Palace January 17th 1895” and “Released Sept 6th 1895.” The red silk has crumbled with age. The last line says “we began this quilt there.”','Why does it say “there,” and not “here”? Where were they when they stitched that line?','It also gives the day she was released. So these words were stitched after she left this room.',P],
+ ['Four pairs of flags',34.1,66.3,[['flags','Two small Hawaiian flags with crossed poles, stitched on dark velvet']],'Crossed Hawaiian flags stand at the four corners of the middle block, all around the Queen’s story.','Find all four pairs on the quilt. Why put them there?','We have found no record of the reason. One idea: the flags keep her story inside Hawaiʻi, whoever is running the government. What is yours?',K('15697562656','Jason Raia','cropped')],
+ ['A ribbon you can read',81,71.5,[['ribbon','A cream ribbon printed with the words KUU HAE, a Hawaiian flag, and the word ALOHA']],'This ribbon is printed, not stitched. You know the first word and the last word. The picture in the middle gives you the other one.',null,'<b>Yes.</b> <i lang="haw">Hae</i> means flag. <i lang="haw">Kuʻu</i> is the same word she used for her flower in the song. The composer Leilehua Lanzilotti writes that ribbons like this one were likely brought to the Queen in secret, around flowers or hidden in baskets of fruit.',K('19594788733','Jeff Kern','cropped and straightened')],
+ ['A name from the riddle',84.2,50.6,[['wilson','A block crossed by a red ribbon with the name John Henry Nalanieha Tuaorai Tamarii Wilson. An owl, a yellow flower and a figure holding a fan are stitched around it'],['grandma','The end of the red ribbon, stitched with the words Worked by Grandma, Nov 22 1895']],'“John Henry Nalanieha Tuaorai Tamarii Wilson.” That is the full name of John Wilson, the young man in the riddle. The end of the ribbon says “Worked by Grandma” and “Nov 22 1895.”','The Queen left this room on September 6. What does the date on the ribbon tell you?','The quilt was not finished here. People were still sewing it more than two months after she was released, and at least one of them was a grandmother.',K('20215764565','Jeff Kern','cropped, turned and straightened')],
+ ['A family in two trees',19.8,82.6,[['tree','Two trees stitched on brown and pink cloth. Names run along the branches. A bird, a spider web and leaves are around them']],'The names are the branches. The tree on brown cloth is full of Townsends. The tree on pink cloth has Wilsons, with John Henry and his mother, Eveline. She was a Townsend before she married. Look for a bird, a fish, an owl and a spider.','Eveline Wilson shared this room with the Queen. So whose story is this quilt telling?','The Queen is in the middle, and the Wilson family takes up two whole blocks. Go back to the riddle. Does this change how you think about Eveline or John Wilson?',K('15697562656','Jason Raia','cropped')]];
+$('qmap').insertAdjacentHTML('beforeend',T.map((t,i)=>`<button data-i="${i}" style="left:${t[1]}%;top:${t[2]}%" aria-label="${i+1}. ${t[0]}">${i+1}</button>`).join(''));
+let bg;const zoom=(f,al,t,w)=>{if(!bg){bg=document.createElement('dialog');bg.className='big';document.body.append(bg);bg.onclick=e=>{if(e.target==bg||e.target.closest('button'))bg.close()}}
+ bg.setAttribute('aria-label',t);bg.innerHTML=`<div><p><b>${t}</b><br>Scroll or drag to move around.</p><button>Close</button></div><div class="pan" tabindex="0" style="--w:${w}px"><img src="img/${f}.jpg" alt="${al}"></div>`;bg.showModal();const p=bg.querySelector('.pan'),m=p.firstChild,mid=()=>{p.scrollLeft=(p.scrollWidth-p.clientWidth)/2;p.scrollTop=(p.scrollHeight-p.clientHeight)/2};m.complete?mid():m.onload=mid;
+ let d;p.onpointerdown=e=>{if(e.pointerType=='mouse'){d=[e.clientX+p.scrollLeft,e.clientY+p.scrollTop];p.setPointerCapture(e.pointerId);e.preventDefault()}};p.onpointermove=e=>{if(d){p.scrollLeft=d[0]-e.clientX;p.scrollTop=d[1]-e.clientY}};p.onpointerup=()=>d=null};
+const see=i=>{const t=T[i];$('qsay').innerHTML=`<h3>${i+1}. ${t[0]}</h3>${t[3].map((p,j)=>`<button class="shot" data-z="${j}" aria-label="See this larger. ${p[1]}."><img src="img/${p[0]}.jpg" alt=""></button>`).join('')}<p>${t[4]}</p>`+(t[5]?`<p class="ask">${t[5]}</p><p id="qa"><button data-a>What we think</button></p>`:`<p class="ask">What does it say?</p><div class="pick">${['Goodbye to the flag','My beloved flag','The flag of the Queen'].map((o,j)=>`<button data-o="${j}">${o}</button>`).join('')}</div><p id="qa"></p>`)+`<p class="src">${t[7]}</p>`;
+ $('qmap').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j==i));$('qsay').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.z){const p=t[3][b.dataset.z];zoom(p[0],p[1],t[0],820)}
+  else if(b.dataset.o){const ok=b.dataset.o==1;b.classList.add(ok?'y':'n');$('qa').innerHTML=ok?t[6]:'Not that one. Look at your word cards for <i lang="haw">kuʻu</i>, and try again.'}
+  else $('qa').innerHTML=t[6]}};
+$('qmap').onclick=e=>{const b=e.target.closest('button');if(b)see(+b.dataset.i)};see(0);
+$('qbig').onclick=()=>zoom('quilt',$('qmap').querySelector('img').alt,'The Queen’s quilt',1200);
 }</script>
 <script src="../documents/reader.js"></script>
 </body>

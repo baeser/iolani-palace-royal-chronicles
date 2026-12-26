@@ -23,6 +23,6 @@ No build step: each folder's `index.html`, `audio/`, `fonts/` and (Grand Hall an
 
 The document readers have one home, `documents/`. `documents/index.html` holds every text, word meaning and plain version. `reader.js` opens an article from that page in a pop-up when a student taps a card (`<a class="doc" data-doc="id">`) in a room. To fix a reading, edit it there once.
 
-Sources are listed at the bottom of each page. Portraits in the Grand Hall, Blue Room and Dining Room are public domain, from Wikimedia Commons. Fonts: Old Standard TT and Source Sans 3 (SIL Open Font License).
+Sources are listed at the bottom of each page. Portraits in the Grand Hall, Blue Room and Dining Room are public domain, from Wikimedia Commons. The photo of the whole quilt in the Imprisonment Room is from Wikimedia Commons, which lists it as public domain; it appears to be ʻIolani Palace’s own photograph, so please confirm with the Palace. Quilt close-ups are by Jeff Kern and Jason Raia (CC BY 2.0). Fonts: Old Standard TT and Source Sans 3 (SIL Open Font License).
 
 `upstairs-room/` only forwards old links to `imprisonment-room/`.
