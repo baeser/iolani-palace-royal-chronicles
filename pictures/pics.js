@@ -1,10 +1,11 @@
 /* Every picture on the site that students can tap, in one place. To fix a caption or a credit, change it here once.
-   Each line: caption, description for screen readers, who made it, license, file name on Wikimedia Commons, what we changed, room, width, height.
+   Each line: caption, description for screen readers, who made it, license, file name on Wikimedia Commons (empty if it is not from there), what we changed, room, width, height.
    In a room, <div data-pics="lamps table"></div> shows a row of pictures, and pics("lamps table") builds one large picture with small ones to choose from. */
 (()=>{
 const HOME=new URL('./',document.currentScript.src).href;
 const PICS={
  "palace-1890":["ʻIolani Palace about 1890.", "An old photograph of a stone palace with a tall central tower and deep porches, behind palm trees", "Frederick George Eyton-Walker", "Public domain", "Iolani Palace, photograph by Frederick George Eyton-Walker, c. 1890.jpg", "", "Front Door", 1200, 826],
+ "hinge":["A door hinge in the Palace today.", "An open silver-colored door hinge covered in raised scrollwork, with a pointed tip at each end of its pin, between two wooden doors", "Ryan Baese", "Used with permission", "", "", "Front Door", 960, 1280],
  "grand-hall":["The Grand Hall today.", "A long hall with a wide wooden staircase in the middle, a blue-green runner on the steps, and two dark statues holding lamps", "w_lemay", "CC BY-SA 2.0", "Grand Hall, ‘Iolani Palace, King Street, Honolulu, HI.jpg", "", "Grand Hall", 1200, 900],
  "grand-hall-old":["The same hall in an old photograph, taken after the Palace opened in 1882.", "A brown old photograph of the hall and staircase, with rows of chairs along both walls and portraits above the doors", "not recorded", "Public domain", "Grand Staircase, Iolani Palace (PPWD-2-2-009, original).jpg", "cropped", "Grand Hall", 705, 506],
  "lamp-figure":["One of the two figures that hold up lamps at the foot of the stairs.", "A metal statue of a bearded man in a helmet, one arm raised to hold a lamp", "Patrick Connelly", "CC BY-SA 2.0", "Lamp at Iolani Palace (21743320041).jpg", "", "Grand Hall", 798, 1200],
@@ -90,8 +91,8 @@ const PICS={
 const LIC={'CC BY 2.0':'by/2.0','CC BY-SA 2.0':'by-sa/2.0','CC BY-SA 4.0':'by-sa/4.0','CC0':'zero/1.0'};
 const esc=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 const src=k=>k=='quilt'?HOME+'../imprisonment-room/img/quilt.jpg':HOME+'img/'+k+'.jpg',file=f=>'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(f.replace(/ /g,'_'));
-const lic=l=>LIC[l]?`<a href="https://creativecommons.org/${l=='CC0'?'publicdomain':'licenses'}/${LIC[l]}/">${l}</a>`:'public domain';
-const credit=k=>{const p=PICS[k];return `Picture: ${p[2]=='not recorded'?'maker not recorded':esc(p[2])}, ${lic(p[3])}${p[5]?', '+p[5]:''}. <a href="${file(p[4])}">Source</a>`};
+const lic=l=>LIC[l]?`<a href="https://creativecommons.org/${l=='CC0'?'publicdomain':'licenses'}/${LIC[l]}/">${l}</a>`:l=='Public domain'?'public domain':esc(l.toLowerCase());
+const credit=k=>{const p=PICS[k];return `Picture: ${p[2]=='not recorded'?'maker not recorded':esc(p[2])}, ${lic(p[3])}${p[5]?', '+p[5]:''}.${p[4]?` <a href="${file(p[4])}">Source</a>`:''}`};
 const btn=(k,c='')=>{const p=PICS[k];return `<button type="button" class="px-b${c}" data-pic="${k}" aria-haspopup="dialog" aria-label="See this larger. ${esc(p[1])}."><img src="${src(k)}" alt="" width="${p[7]}" height="${p[8]}" loading="lazy"></button>`};
 const ok=ids=>ids.trim().split(/\s+/).filter(k=>PICS[k]||console.error('No picture called',k));
 /* one large picture, with small ones to switch between */
