@@ -270,6 +270,7 @@ const st=()=>{const n=S.st.length;document.querySelectorAll('#st button').forEac
 $('st').onclick=e=>{const b=e.target.closest('button');if(!b||S.done)return;const i=+b.dataset.i;if(S.st.includes(i))S.st=S.st.filter(x=>x!=i);else if(S.st.length<5)S.st.push(i);else{$('cn').textContent='You have already chosen five. Tap one to put it back first.';return}keep();st()};
 $('cmp').onclick=()=>{if(S.done){S.done=0;S.st=[]}else S.done=1;keep();st()};st();
 }</script>
+<script src="../pictures/look.js"></script>
 <script src="../documents/reader.js"></script>
 <script src="../reset/reset.js"></script>
 </body>

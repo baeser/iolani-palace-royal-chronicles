@@ -297,6 +297,7 @@ $('read').innerHTML=R.map((r,i)=>`<article id="r${i}"><h3>${r[0]}</h3><p><b>For:
 const claim=()=>{R.forEach((r,i)=>$('r'+i).classList.toggle('on',S.r===i));$('claim').textContent=S.r==null?'Pick the explanation with the best support. Then defend it on paper.':`On paper: “The King put music and hula at the center ${R[S.r][0][0].toLowerCase()+R[S.r][0].slice(1)}. My best evidence is … The biggest problem with my answer is … I still think it holds up because …”`};
 $('read').onclick=e=>{const b=e.target.closest('button');if(b){S.r=+b.dataset.i;keep();claim()}};claim();
 }</script>
+<script src="../pictures/look.js"></script>
 <script src="../documents/reader.js"></script>
 <script src="../reset/reset.js"></script>
 </body>
