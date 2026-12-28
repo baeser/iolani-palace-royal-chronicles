@@ -69,7 +69,7 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
 <li>The painted portraits in the Grand Hall and the Dining Room, and the close-ups of the Queen’s quilt, are credited at the bottom of those lessons.</li>
 </ul></div></section>
 </main>
-<script src="pics.js?v=names"></script>
+<script src="pics.js?v=banjo"></script>
 <script>
 document.querySelectorAll('[data-room]').forEach(d=>{d.className='px-row';d.style.setProperty('--n',3);
  d.innerHTML=picList().filter(p=>p.room==d.dataset.room).map(p=>`<figure>${p.btn}<figcaption>${p.cap}<small>${p.credit}</small></figcaption></figure>`).join('')});
