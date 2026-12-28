@@ -66,7 +66,7 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
 .scale{height:26px;border-radius:13px;background:#ffffff26;display:flex;overflow:hidden}.scale i{display:block;height:100%;transition:width .3s}.scale .k{background:var(--sun)}.scale .m{background:#f6ecd3}.scale .g{background:#5aa58a}
 .key{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:17px}.key span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:8px;background:var(--k);vertical-align:-1px}
 .credit{display:grid;gap:10px}.credit button{text-align:left;font:400 21px/1.35 OS,Georgia,serif;padding:12px 18px}.credit .y{background:var(--sun);color:var(--deep);border-color:var(--sun)}
-.pred{display:grid;border-top:1.5px solid var(--line)}.pred>div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px 40px;padding:22px 0;border-bottom:1.5px solid var(--line);align-items:center}.pred q{font:400 clamp(21px,2.5vw,26px)/1.35 OS,Georgia,serif;quotes:"\201c" "\201d"}.pred p{grid-column:1/-1}.pred p:empty{display:none}.pred p b{display:block;font-size:20px;margin-bottom:6px}.pred .y{background:var(--ink);color:var(--bg);font-weight:700}.pred button{font-size:16px;padding:6px 12px}
+.pred{display:grid;border-top:1.5px solid var(--line)}.pred>div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px 40px;padding:22px 0;border-bottom:1.5px solid var(--line);align-items:center}.pred q{font:400 clamp(21px,2.5vw,26px)/1.35 OS,Georgia,serif;quotes:"\201c" "\201d"}.pred p{grid-column:1/-1}.pred p:empty{display:none}#prs:not([hidden]){display:grid;gap:18px}#prs{scroll-margin-top:70px}#prs h3{font-size:30px}.pred p b{display:block;font-size:20px;margin-bottom:6px}.pred .y{background:var(--ink);color:var(--bg);font-weight:700}.pred button{font-size:16px;padding:6px 12px}
 @media(max-width:720px){.tp,.clues,.pred>div{grid-template-columns:minmax(0,1fr)}}
 nav.rooms{position:static;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:0;padding:0;background:#1b070d;color:#fff;overflow:visible}
 nav.rooms a{padding:0 6px;min-height:46px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:600;line-height:1.2;text-align:center;text-decoration:none}
@@ -113,10 +113,11 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  <h2>A prediction, printed in the King’s book</h2>
  <p>The introduction is by Rollin Daggett, who had been the United States Minister to Hawaiʻi. This is part of its last paragraph.</p>
  <blockquote>“Year by year their footprints will grow more dim along the sands of their reef-sheltered shores, and fainter and fainter will come their simple songs from the shadows of the palms, until finally their voices will be heard no more for ever.”<br><cite>R. M. Daggett, introduction to <i>The Legends and Myths of Hawaii</i>, 1888, page 64</cite></blockquote>
- <p>Daggett told readers these four things in 1888. You know what happened next, so you be the judge. Two of them have a clear answer. Two can be argued, so be ready to defend your choice.</p>
- <div class="pred" id="pr"></div>
+ <div class="docs"><p>First, read the whole page</p><div><a class="doc" href="../documents/#daggett" data-doc="daggett" data-then="Now judge his claims" data-to="prs"><b>The diplomat’s last page</b><span>R. M. Daggett, 1888. The preface has no name on it. About 2 minutes.</span></a></div></div>
+ <p id="prw">Once you open it, four of his claims will appear here for you to judge.</p>
+ <div id="prs" hidden><h3>Now judge four of his claims</h3><p>Daggett told readers these four things in 1888. You know what happened next, so you be the judge. Two of them have a clear answer. Two can be argued, so be ready to defend your choice.</p>
+ <div class="pred" id="pr"></div></div>
  <div class="note"><h3>So why print it?</h3><p>Kalākaua was fighting to show the world that his kingdom had a long history and a future. But the introduction to his book ended by saying the kingdom was finished. Did he read it and allow it? Did he have the power to say no? The sources we found do not tell us. What would you want to find in the archives to settle it?</p></div>
- <div class="docs"><p>Read the real words</p><div><a class="doc" href="../documents/#daggett" data-doc="daggett"><b>The diplomat’s last page</b><span>R. M. Daggett, 1888. The preface has no name on it. About 2 minutes.</span></a></div></div>
  <div class="docs"><p>In Hawaiian: <span lang="haw">ma ka ʻōlelo Hawaiʻi</span></p><div><a class="doc" href="../documents/#palapala-kue" data-doc="palapala-kue"><b><span lang="haw">Palapala Hoopii Kue Hoohuiaina</span></b><span>The petition against annexation, 1897. In Hawaiian, with English to open.</span></a></div></div>
 </div></section>
 
@@ -240,6 +241,9 @@ const V=['Came true','Did not','Not that simple'];S.pr??={};
 $('pr').innerHTML=P.map((p,i)=>`<div><q>${p[0]}</q><span class="row">${V.map((v,j)=>`<button data-i="${i}" data-v="${j}">${v}</button>`).join('')}</span><p aria-live="polite"></p></div>`).join('');
 const pr=()=>P.forEach((p,i)=>{const d=$('pr').children[i],v=S.pr[i];d.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('y',v==j);b.setAttribute('aria-pressed',v==j)});const o=d.lastElementChild,k=String(v??'');if(o.dataset.v!==k){o.dataset.v=k;o.innerHTML=v==null?'':`<b>${p[2][v]}</b>${p[1]}`}});
 $('pr').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.pr[b.dataset.i]=+b.dataset.v;keep();pr()};pr();
+/* the claims stay hidden until the student has opened his last page, or has already answered */
+const seen=()=>{const on=!!S.read||Object.keys(S.pr).length>0;$('prs').hidden=!on;$('prw').hidden=on};seen();
+document.addEventListener('click',e=>{if(!S.read&&e.target.closest('a[data-doc="daggett"]')){S.read=1;keep();seen()}});
 
 /* words */
 const W=[['moolelo','moʻolelo','story, history'],['kuauhau','kūʻauhau','genealogy, family line'],['puke','puke','book'],['kakau','kākau','to write'],['au','au','time, era'],['honua','honua','earth'],['wela','wela','hot, heat'],['kahuli','kahuli','to turn over, overthrow'],['po','pō','night, darkness'],['hanau','hānau','to be born, give birth']];
@@ -274,7 +278,7 @@ $('lines').onclick=e=>{const w=e.target.closest('.w'),p=e.target.closest('[data-
 
 }</script>
 <script src="../pictures/look.js"></script>
-<script src="../documents/reader.js"></script>
+<script src="../documents/reader.js?v=then"></script>
 <script src="../reset/reset.js"></script>
 </body>
 </html>

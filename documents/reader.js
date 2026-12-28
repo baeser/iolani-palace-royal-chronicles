@@ -20,11 +20,13 @@ const show=async(id,href)=>{let d;try{d=(await load()).getElementById(id)}catch{
  a.querySelectorAll('a[href^="http"]').forEach(l=>{l.target='_blank';l.rel='noopener'});
  a.querySelector('.dx-look').insertAdjacentHTML('afterend','<p class="dx-tip">Tap a dotted word for its meaning.'+(a.querySelector('.dx-t .cut')?' The mark <span class="cut">[…]</span> shows where we left words out.':'')+'</p>');
  a.querySelector('.dx-print')?.remove();
- const all=[...document.querySelectorAll('a.doc')],i=all.findIndex(x=>x.dataset.doc==id),nx=i<0?null:all.slice(i+1).find(x=>!locked(x)&&x.dataset.doc!=id);
+ const all=[...document.querySelectorAll('a.doc')],i=all.findIndex(x=>x.dataset.doc==id),{then,to}=all[i]?.dataset??{},nx=i<0||then?null:all.slice(i+1).find(x=>!locked(x)&&x.dataset.doc!=id);
  const row=document.createElement('div');row.className='dx-next';
  if(nx)row.innerHTML=`<a href="${nx.getAttribute('href')}" data-doc="${nx.dataset.doc}">Next in this room: ${nx.querySelector('b').textContent}</a>`;
- row.insertAdjacentHTML('beforeend',`<a href="${home}#${id}">Open a page you can print</a><button type="button">Close</button>`);row.querySelector('button').onclick=()=>box.close();
+ const pr=`<a href="${home}#${id}">Open a page you can print</a>`,end=`<button type="button">${then||'Close'}</button>`;
+ row.insertAdjacentHTML('beforeend',then?end+pr:pr+end);row.querySelector('button').onclick=()=>{box.close();if(to)document.getElementById(to)?.scrollIntoView({behavior:'instant'})};
  w.replaceChildren(a,row);box.style.setProperty('--ac',d.style.getPropertyValue('--ac'));if(!box.open)box.showModal();w.scrollTop=0;w.focus({preventScroll:true})};
+/* a card with data-then ends with that button instead of the next document, and goes to the part of the page named in data-to */
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-doc]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;
  e.preventDefault();if(locked(a))return;if(!box?.open)from=a;show(a.dataset.doc,a.href)});
 /* some documents give away an answer, so they wait until the student has chosen */
