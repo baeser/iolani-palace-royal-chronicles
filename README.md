@@ -14,7 +14,7 @@ Short interactive history lessons for grade 9, each set in one room of ʻIolani 
 | Blue Room | `blue-room/` | The paper no one would sign (1893) |
 | Throne Room | `throne-room/` | Struck from the record (1895) |
 | Imprisonment Room | `imprisonment-room/` | The Queen's riddle (1895) |
-| For Teachers | `teachers/` | Plans, times, what to look for, standards |
+| For Teachers | `teachers/` | Plans, times, what to look for, standards, and the printable student packet |
 | Pictures | `pictures/` | Every photograph of the real rooms and objects, with credits |
 | Documents | `documents/` | 28 public domain readings, nine of them in Hawaiian, opened from cards in each room |
 
@@ -25,6 +25,8 @@ No build step: each folder's `index.html`, `audio/`, `fonts/` and (Grand Hall an
 The document readers have one home, `documents/`. `documents/index.html` holds every text, word meaning and plain version. `reader.js` opens an article from that page in a pop-up when a student taps a card (`<a class="doc" data-doc="id">`) in a room. To fix a reading, edit it there once.
 
 The photographs of real objects also have one home, `pictures/`. `pictures/pics.js` holds every caption, description, maker, license and source. `<div data-pics="lamps table"></div>` shows a row of them, and each room’s `PX` list says which ones open with each pin. To fix a caption or credit, edit it there once. `pictures/look.js` is the pop-up card that opens when someone taps a painting or a white dot in a room’s drawing. Pictures marked CC BY or CC BY-SA must keep their credit lines, and our cropped versions of CC BY-SA pictures are shared under the same license.
+
+The student packet, `teachers/royal-chronicles-on-paper.pdf`, is a finished PDF. It does not change when a room changes, so if you edit a question in a room, make a new packet too. The teacher page links to it by page number: page 3 is the Grand Hall, and each room after that is two pages later.
 
 The teaching standards are on the teacher page twice: in the tables under “Standards” and in each room’s list. If you change a match, change both. The descriptions are our own short versions, not official wording. If you change a lesson, check that its standards still fit.
 
