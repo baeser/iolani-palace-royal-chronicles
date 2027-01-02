@@ -97,7 +97,17 @@ nav.rooms a:hover,nav.rooms a[aria-current]{background:var(--c);color:var(--t);t
  </svg></div>
  <div class="band look"><div class="in"><div class="tabs" id="tabs"></div><div id="say" aria-live="polite"></div></div></div>
 </header>
-<nav aria-label="Parts of this lesson"><a href="#four">The songwriters</a><a href="#trial">The trial</a><a href="#words">The words</a><a href="#song">The anthem</a><a href="#why">The question</a><a href="#after">What happened next</a></nav>
+<nav aria-label="Parts of this lesson"><a href="#real">The real room</a><a href="#four">The songwriters</a><a href="#trial">The trial</a><a href="#words">The words</a><a href="#song">The anthem</a><a href="#why">The question</a><a href="#after">What happened next</a></nav>
+
+<section class="band" id="real"><div class="in">
+ <h2>Look around the real room</h2>
+ <p>The picture at the top is a drawing. These are photographs. Tap one to see it larger.</p>
+ <div data-pics="gold-wide gold-songs"></div>
+ <div class="tall" data-pics="gold-tusks gold-rug gold-lamp"></div>
+ <p><b>How do you bring back a color?</b> This room had been seen only in a few black-and-white photographs. To restore it, experts searched for scraps of the first cloth and found three. They matched the gold of the curtains to threads hidden inside one of them. The room opened again in 2011.</p>
+ <p><b>One tusk was lost for years.</b> It turned up in Minnesota, along with the table, and the family that had them gave them back to the Palace.</p>
+ <p>Now compare the photographs with the drawing. What did we get right? What did we have to guess?</p>
+</div></section>
 
 <style>
 .who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.who>div{background:var(--soft);border-radius:8px;padding:18px;display:grid;gap:12px;align-content:space-between}
@@ -204,7 +214,7 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
   <li>Hula law: <a href="https://archives.starbulletin.com/2006/04/16/features/story01.html">Honolulu Star-Bulletin, 2006</a> (1830 edict); <a href="https://blog.bishopmuseum.org/nupepa/law-restricting-hula-performances-1859/">Bishop Museum</a> (1859 law).</li>
   <li>Anthem text: <a href="https://www.iolanipalace.org/hawaiiponoi/">The Friends of ʻIolani Palace</a>. First performance: <a href="https://www.huapala.org/Hawaii/Hawaii_Ponoi.html">Huapala</a>. Melody: <a href="https://hymnary.org/hymn/MH1899/page/33"><i>The Morning Hour</i></a> (1896), page 33, moved down one step.</li>
   <li>The songwriters: <a href="https://ags.hawaii.gov/?p=35785">Hawaiʻi State Archives</a>; <a href="https://www.pbs.org/video/mele-hawaii-the-kalakaua-family-pk3h37">PBS Hawaiʻi</a>; <a href="https://imagesofoldhawaii.com/na-lani-%CA%BBeha">Images of Old Hawaiʻi</a>.</li>
-  <li>W. R. Castle: <a href="https://digitalarchives.hawaii.gov/item/ark:70111/1zTl">State Archives photograph of the Committee of Safety</a>. The 1896 law: <a href="https://civilbeat.org/2026/06/makana-eyre-how-an-1896-ban-failed-to-kill-the-hawaiian-language/">Honolulu Civil Beat, 2026</a>. The room: <a href="https://www.honolulumagazine.com/?p=16282">Honolulu Magazine</a>. The banjo: the Palace's own display sign, photographed on a tour. Ipu heke: <a href="https://www.hawaiialive.org/resource/ipu-heke">Bishop Museum</a>.</li>
+  <li>W. R. Castle: <a href="https://digitalarchives.hawaii.gov/item/ark:70111/1zTl">State Archives photograph of the Committee of Safety</a>. The 1896 law: <a href="https://civilbeat.org/2026/06/makana-eyre-how-an-1896-ban-failed-to-kill-the-hawaiian-language/">Honolulu Civil Beat, 2026</a>. The room, its restoration and the tusks: <a href="https://www.honolulumagazine.com/iolani-palace-new-room-opens/">Honolulu Magazine, 2011</a>, and <a href="https://www.iolanipalace.org/sacred-palace/the-palace/music-room/">The Friends of ʻIolani Palace</a>. The banjo: the Palace's own display sign, photographed on a tour. Ipu heke: <a href="https://www.hawaiialive.org/resource/ipu-heke">Bishop Museum</a>.</li>
  </ul></details>
  <details><summary>Notes for reviewers: what we would like checked</summary><ul>
   <li>Pictures we could not find. We have no free photograph of the 1883 program or the piano in this room. May we use one from the Palace or the Bishop Museum?</li>
@@ -213,11 +223,11 @@ details{border-top:1.5px solid var(--line);padding-top:14px}summary{cursor:point
   <li>Our word-by-word reading of the anthem, especially <i lang="haw">ponoʻī</i> and <i lang="haw">na kāua e pale</i>.</li>
   <li>Who was charged. The <i>Hawaiian Gazette</i> of March 7, 1883, says William Auld was charged alongside Grieve, for publishing the program. Paul Lucas writes that only Grieve was charged. We name only Grieve. Which is right?</li>
   <li>Whether playing the anthem's melody alone, on synthesized strings, is appropriate.</li>
-  <li>The room drawing. The gold drapes and green trim follow published descriptions. The banjo is drawn from the King's own, which the Palace displays in a different room. The arrangement, the other instruments and the round seat are imagined.</li>
+  <li>The room drawing. The gold drapes and green trim follow published descriptions. The banjo is drawn from the King's own, which the Palace displays in a different room. A round gold seat stands in the room today. The arrangement and the other instruments are imagined.</li>
  </ul></details>
 </div></section>
 
-<script src="../pictures/pics.js?v=banjo"></script>
+<script src="../pictures/pics.js?v=gold"></script>
 <script>{
 const $=i=>document.getElementById(i),KEY='song-list-1';let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
 const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
